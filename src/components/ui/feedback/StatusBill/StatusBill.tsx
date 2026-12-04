@@ -1,7 +1,6 @@
 import Icon from "@/components/icons";
 import { View } from "react-native";
 import { Typography } from "../../typography";
-import { STATUS_ICON_SIZE } from "./constants";
 
 import { StatusBillProps } from "./types";
 import useStyles from "./useStyles";
@@ -17,7 +16,7 @@ const StatusBill = ({
   return (
     <View style={[styles.container, style]}>
       {iconName && (
-        <Icon name={iconName} size={STATUS_ICON_SIZE} color={typographyColor} />
+        <Icon name={iconName} size="xs" color={typographyColor} />
       )}
       <Typography
         variant="xsmallBold"

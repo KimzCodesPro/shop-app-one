@@ -1,7 +1,9 @@
 import { ColorValue, StyleProp, ViewStyle } from "react-native";
 import iconMapper from "./components/iconMapper";
+import { ICON_SIZES } from "./constants";
 
 export type IconName = keyof typeof iconMapper;
+export type IconSize = keyof typeof ICON_SIZES;
 
 export type IconBase = {
   size?: number;
@@ -12,4 +14,5 @@ export type IconBase = {
 export type IconProps = {
   name: IconName;
   flipOnRTL?: boolean;
-} & IconBase;
+  size?: IconSize;
+} & Omit<IconBase, "size">;

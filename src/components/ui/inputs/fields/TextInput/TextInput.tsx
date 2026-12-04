@@ -4,7 +4,6 @@ import { Pressable, TextInput as RNTextInput } from "react-native";
 import FieldWrapper from "../shared/FieldWrapper";
 import { fieldCurrentStatus } from "../shared/helpers";
 import useSharedStyles from "../shared/useSharedStyles";
-import { TEXT_INPUT_ICON_SIZE } from "./constants";
 import { TextInputProps } from "./types";
 const TextInput = ({
   label,
@@ -48,7 +47,7 @@ const TextInput = ({
         <Pressable onPress={() => setPasswordVisible(!passwordVisible)}>
           <Icon
             name={passwordVisible ? "eye-off" : "eye"}
-            size={TEXT_INPUT_ICON_SIZE}
+            size="md"
             color={colors.foreground.tertiary}
           />
         </Pressable>
@@ -58,7 +57,7 @@ const TextInput = ({
         <Pressable onPress={clearInput}>
           <Icon
             name="close"
-            size={TEXT_INPUT_ICON_SIZE}
+            size="md"
             color={colors.foreground.tertiary}
           />
         </Pressable>

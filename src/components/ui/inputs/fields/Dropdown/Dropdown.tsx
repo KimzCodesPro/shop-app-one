@@ -6,7 +6,6 @@ import { Typography } from "../../../typography";
 import FieldWrapper from "../shared/FieldWrapper";
 import { fieldCurrentStatus } from "../shared/helpers";
 import useSharedStyles from "../shared/useSharedStyles";
-import { CHEVRON_ICON_SIZE } from "./constants";
 import DropdownList from "./DropdownList";
 import { DropdownProps } from "./types";
 
@@ -69,7 +68,7 @@ const Dropdown = ({
           </Typography>
           <Icon
             name={isOpen ? "chevron-up" : "chevron-down"}
-            size={CHEVRON_ICON_SIZE}
+            size="lg"
             color={colors.foreground.tertiary}
           />
         </FieldWrapper>

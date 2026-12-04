@@ -1,9 +1,10 @@
 import { useTranslation } from "@/hooks";
 import { Text, View } from "react-native";
 import iconMapper from "./components/iconMapper";
+import { ICON_SIZES } from "./constants";
 import { IconProps } from "./types";
 
-const Icon = ({ name, size, color, style, flipOnRTL }: IconProps) => {
+const Icon = ({ name, size = "lg", color, style, flipOnRTL }: IconProps) => {
   const { direction } = useTranslation();
 
   const IconComponent = iconMapper[name];
@@ -20,7 +21,7 @@ const Icon = ({ name, size, color, style, flipOnRTL }: IconProps) => {
 
   return (
     <IconComponent
-      size={size}
+      size={ICON_SIZES[size]}
       color={color}
       style={[style, { transform: [{ scaleX: shouldFlip ? -1 : 1 }] }]}
     />
