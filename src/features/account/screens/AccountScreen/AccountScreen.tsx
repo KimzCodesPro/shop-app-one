@@ -1,4 +1,4 @@
-import { userPlaceholder } from "@/assets/images";
+import { userSample } from "@/assets/images";
 import { UserGreeting } from "@/components/ui/display";
 import { Button, RadioGroup, SwitchGroup } from "@/components/ui/inputs";
 import { ScreenLayout } from "@/components/ui/layout";
@@ -39,7 +39,7 @@ const AccountScreen = () => {
       >
         <UserGreeting
           size="lg"
-          imgSrc={userPlaceholder}
+          imgSrc={userSample}
           userName="John Doe"
           meta="kareem@gmail.com"
         />
