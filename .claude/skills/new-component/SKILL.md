@@ -6,69 +6,15 @@ argument-hint: <ComponentName> <location>
 
 # new-component
 
-Usage: `/new-component <ComponentName> <location>`
-
-Examples:
-- `/new-component ProductCard src/components/ui/card`
-- `/new-component OrderSummary src/features/checkout/components`
-
 Arguments: `$ARGUMENTS`
 
-## Steps
+The templates live in `scripts/new-component.js`. Do not write the component files by hand — run the script.
 
-1. Parse the arguments: the first is the component name, the second is the parent folder (relative to the repo root).
-   - If either is missing, ask the user for it.
-   - Convert the name to PascalCase (e.g. `product-card` → `ProductCard`).
-   - If `<location>/<Name>` already exists, stop and tell the user. Never overwrite.
-
-2. Create the folder `<location>/<Name>/` with exactly these three files (replace `Name` with the component name):
-
-**`Name.tsx`**
-```tsx
-import { View } from "react-native";
-import { NameProps } from "./types";
-import useStyles from "./useStyles";
-
-const Name = ({ style }: NameProps) => {
-  const { styles } = useStyles();
-
-  return <View style={[styles.container, style]} />;
-};
-
-export default Name;
-```
-
-**`types.ts`**
-```ts
-import { StyleProp, ViewStyle } from "react-native";
-
-export type NameProps = {
-  style?: StyleProp<ViewStyle>;
-};
-```
-
-**`useStyles.ts`**
-```ts
-import { useTheme } from "@/hooks";
-import { StyleSheet } from "react-native";
-
-const useStyles = () => {
-  const colors = useTheme();
-
-  const styles = StyleSheet.create({
-    container: {},
-  });
-
-  return { styles, colors };
-};
-
-export default useStyles;
-```
-
-3. If `<location>/index.ts` exists (a barrel file), add the export, keeping the list alphabetical:
-   ```ts
-   export { default as Name } from "./Name/Name";
+1. Work out the component name and the parent folder from the arguments.
+   - The input may be loose (e.g. `product card home components`). Find the real folder in the repo; if it is ambiguous or missing, ask the user.
+2. From the repo root, run:
+   ```sh
+   npm run -s new-component -- <ComponentName> <location>
    ```
-   Do not create an `index.ts` if there isn't one.
-
-4. Do not add `helpers.ts`, extra props, or logic — the scaffold stays minimal. Report the created file paths to the user.
+   The script converts the name to PascalCase, refuses to overwrite an existing folder, creates `<Name>.tsx`, `types.ts` and `useStyles.ts`, and adds the export to `<location>/index.ts` if that file exists.
+3. Report the created/updated paths the script prints. If it fails, show the error to the user.
