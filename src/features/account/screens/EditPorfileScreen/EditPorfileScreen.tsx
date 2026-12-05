@@ -1,4 +1,4 @@
-import { userPlaceholder } from "@/assets/images";
+import { userSample } from "@/assets/images";
 import { Avatar } from "@/components/ui/display";
 import { Button, TextInput } from "@/components/ui/inputs";
 import { ScreenLayout } from "@/components/ui/layout";
@@ -17,7 +17,7 @@ const EditPorfileScreen = () => {
       <Avatar
         size="lg"
         enableUploader
-        imgSrc={userPlaceholder}
+        imgSrc={userSample}
         style={styles.avatar}
       />
       <View style={styles.form}>
