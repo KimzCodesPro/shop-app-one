@@ -4,7 +4,6 @@ import styles from "./CategoryTabStyles";
 import type { CategoryTabProps } from "./types";
 
 const CategoryTab = ({ categories }: CategoryTabProps) => {
-  console.log(categories);
   return (
     <View style={styles.container}>
       {categories.map((category) => (
@@ -13,7 +12,7 @@ const CategoryTab = ({ categories }: CategoryTabProps) => {
           categoryName={category.categoryName}
           productsCount={category.productsCount}
           imgSrc={category.img}
-          onPress={() => console.log()}
+          onPress={() => {}}
         />
       ))}
     </View>

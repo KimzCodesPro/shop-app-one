@@ -2,11 +2,16 @@ import { userSample } from "@/assets/images";
 import { TextInput } from "@/components/ui/inputs";
 import { ScreenLayout } from "@/components/ui/layout";
 import { Tabs } from "@/components/ui/navigations";
-import { CATEGORIES_LIST } from "@/features/home/data/categories";
+import {
+  BRANDS_LIST,
+  CATEGORIES_LIST,
+  PRODUCTS_LIST,
+  PRODUCTS_SLIDES,
+} from "@/features/home/data";
 import { useTranslation } from "@/hooks";
 import { useRouter } from "expo-router";
-import { Pressable, Text, View } from "react-native";
-import { CategoryTab, Header } from "./components";
+import { Pressable } from "react-native";
+import { CategoryTab, Header, HomeTab } from "./components";
 import styles from "./homeScreenStyles";
 
 const HomeScreen = () => {
@@ -37,9 +42,11 @@ const HomeScreen = () => {
             tabPrefix: "home",
             tabTitle: t("home_TabHome"),
             tabContent: (
-              <View>
-                <Text>all</Text>
-              </View>
+              <HomeTab
+                slides={PRODUCTS_SLIDES}
+                products={PRODUCTS_LIST}
+                brands={BRANDS_LIST}
+              />
             ),
           },
           {
