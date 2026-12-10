@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Pressable, View } from "react-native";
+import { Gutter } from "../../layout";
 import { Typography } from "../../typography";
 import { TabsProps } from "./types";
 import useStyles from "./useStyles";
@@ -19,30 +20,33 @@ const Tabs = ({ tabs, initialTab, onTabChange, style }: TabsProps) => {
 
   return (
     <View style={[styles.container, style]}>
-      <View style={styles.tabBar}>
-        {tabs.map((tab) => {
-          const isActive = activeTab === tab.tabPrefix;
-          return (
-            <Pressable
-              key={tab.tabPrefix}
-              onPress={() => handleTabPress(tab.tabPrefix)}
-              style={isActive ? [styles.tab, styles.activeTab] : styles.tab}
-            >
-              <Typography
-                variant="smallBold"
-                textAlign="center"
-                color={
-                  isActive
-                    ? colors.foreground.primary
-                    : colors.foreground.tertiary
-                }
+      <Gutter>
+        <View style={styles.tabBar}>
+          {tabs.map((tab) => {
+            const isActive = activeTab === tab.tabPrefix;
+            return (
+              <Pressable
+                key={tab.tabPrefix}
+                onPress={() => handleTabPress(tab.tabPrefix)}
+                style={isActive ? [styles.tab, styles.activeTab] : styles.tab}
               >
-                {tab.tabTitle}
-              </Typography>
-            </Pressable>
-          );
-        })}
-      </View>
+                <Typography
+                  variant="smallBold"
+                  textAlign="center"
+                  color={
+                    isActive
+                      ? colors.foreground.primary
+                      : colors.foreground.tertiary
+                  }
+                >
+                  {tab.tabTitle}
+                </Typography>
+              </Pressable>
+            );
+          })}
+        </View>
+      </Gutter>
+
       <View style={styles.tabContent}>{activeTabContent}</View>
     </View>
   );

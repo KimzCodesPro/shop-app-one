@@ -28,6 +28,7 @@ const PRODUCTS_SLIDES = [
 
 const PRODUCTS_LIST = [
   {
+    id: 1,
     productName: "Marc Jacobs Mini",
     brand: "Marc Jacobs",
     price: 149,
@@ -35,12 +36,14 @@ const PRODUCTS_LIST = [
     img: productSample,
   },
   {
+    id: 2,
     productName: "Second Item",
     brand: "Brand Name",
     price: 99,
     img: productSample2,
   },
   {
+    id: 3,
     productName: "Third Item",
     brand: "Brand Name",
     price: 79,
@@ -48,12 +51,14 @@ const PRODUCTS_LIST = [
     img: productSample3,
   },
   {
+    id: 4,
     productName: "Fourth Item",
     brand: "Brand Name",
     price: 129,
     img: productSample4,
   },
   {
+    id: 5,
     productName: "Fifth Item",
     brand: "Brand Name",
     price: 59,
@@ -61,12 +66,14 @@ const PRODUCTS_LIST = [
     img: productSample,
   },
   {
+    id: 6,
     productName: "Sixth Item",
     brand: "Brand Name",
     price: 89,
     img: productSample2,
   },
   {
+    id: 7,
     productName: "Seventh Item",
     brand: "Brand Name",
     price: 109,

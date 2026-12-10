@@ -1,28 +1,92 @@
-import { PromoBannerCard } from "@/components/ui/card";
-import { Carousel } from "@/components/ui/display";
+import { ProductCard, PromoBannerCard } from "@/components/ui/card";
+import { Brand, Carousel } from "@/components/ui/display";
+import Gutter from "@/components/ui/layout/Gutter/Gutter";
+import { useTranslation } from "@/hooks";
 import { View } from "react-native";
+import Section from "../Section/Section";
+import styles from "./HomeTabStyles";
 import { HomeTabProps } from "./types";
 
 const HomeTab = ({ slides, products, brands }: HomeTabProps) => {
+  const { t } = useTranslation();
   return (
     <View>
-      <Carousel
-        loop={true}
-        autoplay={true}
-        autoplayInterval={4000}
-        data={slides}
-        height={135}
-        paginationDotType="circle"
-        renderItem={(item) => (
-          <PromoBannerCard
-            key={item.id}
-            title={item.title}
-            shopName={item.shopName}
-            imgSrc={item.img}
-            onPress={() => {}}
-          />
-        )}
-      />
+      <Gutter>
+        <Carousel
+          loop={true}
+          autoplay={true}
+          autoplayInterval={4000}
+          data={slides}
+          height={135}
+          paginationDotType="circle"
+          renderItem={(item) => (
+            <PromoBannerCard
+              key={item.id}
+              title={item.title}
+              shopName={item.shopName}
+              imgSrc={item.img}
+              onPress={() => {}}
+            />
+          )}
+        />
+      </Gutter>
+
+      <View style={styles.sectionsContainer}>
+        {/* brand section */}
+        <Section
+          title={t("home_popularBrands")}
+          actionBtn={{ text: t("home_seeAll"), onPress: () => {} }}
+          itemHorizontalSpace="large"
+          items={brands}
+          renderItem={(item) => (
+            <Brand
+              key={item.id}
+              name={item.name}
+              logo={item.logo}
+              onPress={() => {}}
+            />
+          )}
+        />
+        {/* new arrivals sections */}
+        <Section
+          title={t("home_newArrivals")}
+          actionBtn={{ text: t("home_seeAll"), onPress: () => {} }}
+          itemHorizontalSpace="large"
+          items={products}
+          renderItem={(item) => (
+            <ProductCard
+              style={styles.product}
+              key={item.id}
+              productName={item.productName}
+              brand={item.brand}
+              price={item.price}
+              imgSrc={item.img}
+              isFavorite={false}
+              onPress={() => {}}
+            />
+          )}
+        />
+        {/* Hot Deals sections */}
+        <Section
+          title={t("home_hotDeals")}
+          actionBtn={{ text: t("home_seeAll"), onPress: () => {} }}
+          itemHorizontalSpace="large"
+          items={products}
+          renderItem={(item) => (
+            <ProductCard
+              style={styles.product}
+              key={item.id}
+              productName={item.productName}
+              brand={item.brand}
+              price={item.price}
+              discountPrice={item.salePrice}
+              imgSrc={item.img}
+              isFavorite={false}
+              onPress={() => {}}
+            />
+          )}
+        />
+      </View>
     </View>
   );
 };

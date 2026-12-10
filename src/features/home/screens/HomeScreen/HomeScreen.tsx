@@ -1,6 +1,6 @@
 import { userSample } from "@/assets/images";
 import { TextInput } from "@/components/ui/inputs";
-import { ScreenLayout } from "@/components/ui/layout";
+import { Gutter, ScreenLayout } from "@/components/ui/layout";
 import { Tabs } from "@/components/ui/navigations";
 import {
   BRANDS_LIST,
@@ -19,23 +19,34 @@ const HomeScreen = () => {
   const router = useRouter();
 
   return (
-    <ScreenLayout hasTabBar scrollable contentContainerStyle={styles.container}>
-      <Header
-        userName={t("home_greeting", { name: "Jonathan" })}
-        meta={t("home_greetingSub")}
-        imgSrc={userSample}
-        unReadNotifications={true}
-        onUserPress={() => router.navigate("/")}
-        onFavoritePress={() => router.push("/")}
-        onNotificationPress={() => router.push("/")}
-      />
-      <Pressable onPress={() => router.push("/")}>
-        <TextInput
-          icon="search"
-          value=""
-          placeholder={t("home_searchPlaceholder")}
+    <ScreenLayout
+      paddingSides="none"
+      hasTabBar
+      scrollable
+      contentContainerStyle={styles.container}
+    >
+      <Gutter>
+        <Header
+          userName={t("home_greeting", { name: "Jonathan" })}
+          meta={t("home_greetingSub")}
+          imgSrc={userSample}
+          unReadNotifications={true}
+          onUserPress={() => router.navigate("/")}
+          onFavoritePress={() => router.push("/")}
+          onNotificationPress={() => router.push("/")}
         />
-      </Pressable>
+      </Gutter>
+
+      <Gutter>
+        <Pressable onPress={() => router.push("/")}>
+          <TextInput
+            icon="search"
+            value=""
+            placeholder={t("home_searchPlaceholder")}
+          />
+        </Pressable>
+      </Gutter>
+
       <Tabs
         tabs={[
           {
