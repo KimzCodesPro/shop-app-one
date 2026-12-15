@@ -3,9 +3,12 @@ import spacing from "@/constants/spacing";
 import { useTheme } from "@/hooks";
 import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
+import { IMAGE_HEIGHT } from "./constants";
+import { ProductCardImageHeight } from "./types";
+
 const { VS, HS } = scalingMethods;
 
-const useStyles = () => {
+const useStyles = (imageHeight: ProductCardImageHeight) => {
   const colors = useTheme();
 
   const styles = StyleSheet.create({
@@ -13,7 +16,7 @@ const useStyles = () => {
       gap: spacing.space8.height,
     },
     header: {
-      height: VS(150),
+      height: IMAGE_HEIGHT[imageHeight],
       borderRadius: radius.lg,
       overflow: "hidden",
     },

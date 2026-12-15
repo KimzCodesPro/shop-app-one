@@ -4,7 +4,7 @@ import { ScreenLayout, VerticalScrollView } from "@/components/ui/layout";
 import { TopBar } from "@/components/ui/navigations";
 import AddressDetails from "./components/AddressDetails/AddressDetails";
 import AddressesList from "./components/AddressesList/AddressesList";
-import addressesList from "./components/AddressesList/data";
+import addressesList from "@/mockData/addresses";
 import useAddressListScreen from "./useAddressListScreen";
 
 export default function AddressListScreen() {

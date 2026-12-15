@@ -21,7 +21,9 @@
       "common_expires": "تنتهي {{date}}",
       "common_fieldEmail": "البريد الإلكتروني",
       "common_fieldUserName": "اسم المستخدم",
+      "common_hotDeals": "عروض ساخنة",
       "common_itemsCount": "{{count}} منتجات",
+      "common_newArrivals": "وصل حديثاً",
       "common_orderSummary": "ملخص الطلب",
       "common_paymentMastercard": "ماستركارد",
       "common_paymentMethods": "طرق الدفع",
@@ -30,6 +32,8 @@
       "common_placeholderEmail": "أدخل بريدك الإلكتروني",
       "common_placeholderNewPassword": "أدخل كلمة المرور الجديدة",
       "common_placeholderUserName": "أدخل اسم المستخدم",
+      "common_popularBrands": "أشهر الماركات",
+      "common_productCount": "{{count}} منتج",
       "common_qty": "الكمية",
       "common_save": "حفظ",
       "common_setAsDefault": "تعيين كافتراضي",
@@ -155,15 +159,15 @@
       "home_myProfile": "حسابي",
       "home_greeting": "مرحباً، {{name}}",
       "home_greetingSub": "هيا نتسوّق",
-      "home_newArrivals": "وصل حديثاً",
       "home_seeAll": "عرض الكل",
-      "home_hotDeals": "عروض ساخنة",
-      "home_popularBrands": "أشهر الماركات",
       "home_categories": "الأقسام",
       "home_searchPlaceholder": "بحث...",
       "home_categoryProductCount": "{{count}} منتج",
       "home_TabCategory": "الفئات",
-      "home_TabHome": "الرئيسية"
+      "home_TabHome": "الرئيسية",
+      "products_title": "المنتجات",
+      "brands_count": "{{count}} ماركة",
+      "brands_title": "الماركات"
     }
   },
   "en": {
@@ -188,7 +192,9 @@
       "common_expires": "Expires {{date}}",
       "common_fieldEmail": "Email",
       "common_fieldUserName": "Username",
+      "common_hotDeals": "Hot Deals",
       "common_itemsCount": "{{count}} items",
+      "common_newArrivals": "New Arrivals",
       "common_orderSummary": "Order Summary",
       "common_paymentMastercard": "Mastercard",
       "common_paymentMethods": "Payment Methods",
@@ -197,6 +203,8 @@
       "common_placeholderEmail": "Enter your email",
       "common_placeholderNewPassword": "Enter your new password",
       "common_placeholderUserName": "Enter your username",
+      "common_popularBrands": "Popular Brands",
+      "common_productCount": "{{count}} Product",
       "common_qty": "Qty",
       "common_save": "Save",
       "common_setAsDefault": "Set as Default",
@@ -322,15 +330,15 @@
       "home_myProfile": "My Profile",
       "home_greeting": "Hi, {{name}}",
       "home_greetingSub": "Let's go shopping",
-      "home_newArrivals": "New Arrivals",
       "home_seeAll": "See All",
-      "home_hotDeals": "Hot Deals",
-      "home_popularBrands": "Popular Brands",
       "home_categories": "Categories",
       "home_searchPlaceholder": "Search...",
       "home_categoryProductCount": "{{count}} Product",
       "home_TabCategory": "Category",
-      "home_TabHome": "Home"
+      "home_TabHome": "Home",
+      "products_title": "Products",
+      "brands_count": "{{count}} Brand",
+      "brands_title": "Brands"
     }
   }
 }
