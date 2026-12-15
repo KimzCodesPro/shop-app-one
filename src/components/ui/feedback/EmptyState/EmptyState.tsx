@@ -41,7 +41,6 @@ const EmptyState = ({
           variant="primary"
           title={actionBtn.title}
           onPress={actionBtn.onPress}
-          style={styles.action}
         />
       )}
     </View>
