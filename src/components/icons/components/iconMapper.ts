@@ -25,6 +25,7 @@ import FileText from "./FileText";
 import Heart from "./Heart";
 import HeartFilled from "./HeartFilled";
 import Help from "./Help";
+import History from "./History";
 import Home from "./Home";
 import ImageOff from "./ImageOff";
 import InfoCircle from "./InfoCircle";
@@ -100,6 +101,7 @@ const icons = {
   "chevron-right": ChevronRight,
   "chevron-left": ChevronLeft,
   trash: Trash,
+  history: History,
 } as const;
 
 export default icons;

@@ -1,10 +1,13 @@
 import { useTranslation } from "@/hooks";
-import { NOTIFICATIONS_LIST } from "@/mockData/notifications";
+import {
+  HAS_NOTIFICATIONS,
+  NOTIFICATIONS_LIST,
+} from "@/mockData/notifications";
 
 const useNotificationsScreen = () => {
   const { t } = useTranslation();
 
-  const notifications = NOTIFICATIONS_LIST;
+  const notifications = HAS_NOTIFICATIONS ? NOTIFICATIONS_LIST : [];
 
   return {
     t,

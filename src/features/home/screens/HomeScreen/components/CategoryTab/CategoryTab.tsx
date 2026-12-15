@@ -1,11 +1,11 @@
-import { View } from "react-native";
+import { Gutter } from "@/components/ui/layout";
 import CategoryCard from "../CategoryCard/CategoryCard";
 import styles from "./CategoryTabStyles";
 import type { CategoryTabProps } from "./types";
 
 const CategoryTab = ({ categories }: CategoryTabProps) => {
   return (
-    <View style={styles.container}>
+    <Gutter style={styles.container}>
       {categories.map((category) => (
         <CategoryCard
           key={category.id}
@@ -15,7 +15,7 @@ const CategoryTab = ({ categories }: CategoryTabProps) => {
           onPress={() => {}}
         />
       ))}
-    </View>
+    </Gutter>
   );
 };
 

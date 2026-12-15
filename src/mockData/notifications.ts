@@ -26,6 +26,6 @@ const NOTIFICATIONS_LIST = [
 ] as const;
 
 // Toggle to preview the screen with or without notifications.
-const HAS_NOTIFICATIONS: boolean = true;
+const HAS_NOTIFICATIONS: boolean = false;
 
 export { HAS_NOTIFICATIONS, NOTIFICATIONS_LIST };
