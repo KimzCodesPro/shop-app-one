@@ -1,7 +1,6 @@
 import Icon from "@/components/icons";
 import { Pressable, View } from "react-native";
 import { Typography } from "../../typography";
-import { ROW_ICON_SIZE } from "./constants";
 import RowNavTrailing from "./RowNavTrailing";
 import { RowNavProps } from "./types";
 import useStyles from "./useStyles";
@@ -21,7 +20,7 @@ const RowNav = ({
       <View style={styles.mainInfo}>
         <Icon
           name={icon}
-          size={ROW_ICON_SIZE}
+          size="lg"
           color={rowNavItemColor[variant]}
         />
         <Typography variant="smallBold" color={rowNavItemColor[variant]}>

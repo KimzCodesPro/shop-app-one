@@ -2,7 +2,6 @@ import Icon from "@/components/icons";
 import { useRouter } from "expo-router";
 import { Pressable, View } from "react-native";
 import { Typography } from "../../typography";
-import { ICON_SIZE } from "./constant";
 import { TopBarProps } from "./types";
 import useStyles from "./useStyles";
 
@@ -32,7 +31,7 @@ const TopBar = ({ title, goBack, forceBack, actionBtn }: TopBarProps) => {
           >
             <Icon
               name="chevron-left"
-              size={ICON_SIZE}
+              size="lg"
               color={colors.foreground.primary}
               flipOnRTL
             />
@@ -55,7 +54,7 @@ const TopBar = ({ title, goBack, forceBack, actionBtn }: TopBarProps) => {
           >
             <Icon
               name={actionBtn.iconName}
-              size={ICON_SIZE}
+              size="lg"
               color={colors.foreground.primary}
               flipOnRTL={actionBtn?.flipOnRTL}
             />

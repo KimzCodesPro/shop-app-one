@@ -1,4 +1,3 @@
-import { TAB_ICON_SIZE } from "./constants";
 import Icon from "@/components/icons";
 import { Pressable, View } from "react-native";
 import { Typography } from "../../typography";
@@ -34,7 +33,7 @@ const CustomBottomTabButton = ({
     >
       <View style={styles.tabItem}>
         <View style={styles.iconWrapper}>
-          <Icon size={TAB_ICON_SIZE} name={iconName} color={focusedColor} />
+          <Icon size="lg" name={iconName} color={focusedColor} />
           {!!badge && (
             <View style={styles.badge}>
               <Typography

@@ -1,4 +1,3 @@
-import { ADDRESS_ICON_SIZE } from "./constants";
 import {
   addressColorMapping,
   addressIcon,
@@ -56,19 +55,19 @@ const AddressDetails = ({
       {/* info in list */}
       <View style={styles.addressInfoList}>
         <View style={styles.addressInfoSlot}>
-          <Icon name="map-pin" size={ADDRESS_ICON_SIZE} color={colors.foreground.tertiary} />
+          <Icon name="map-pin" size="md" color={colors.foreground.tertiary} />
           <Typography color={colors.foreground.tertiary} variant="smallRegular">
             {city}
           </Typography>
         </View>
         <View style={styles.addressInfoSlot}>
-          <Icon name="building" color={colors.foreground.tertiary} size={ADDRESS_ICON_SIZE} />
+          <Icon name="building" color={colors.foreground.tertiary} size="md" />
           <Typography color={colors.foreground.tertiary} variant="smallRegular">
             {t("account_building")} {buildingNum}
           </Typography>
         </View>
         <View style={styles.addressInfoSlot}>
-          <Icon name="layers" color={colors.foreground.tertiary} size={ADDRESS_ICON_SIZE} />
+          <Icon name="layers" color={colors.foreground.tertiary} size="md" />
           <Typography color={colors.foreground.tertiary} variant="smallRegular">
             {t("account_addAddressFieldFloor")} {floorNum}
           </Typography>
@@ -77,7 +76,7 @@ const AddressDetails = ({
           <Icon
             name="info-circle"
             color={colors.foreground.tertiary}
-            size={ADDRESS_ICON_SIZE}
+            size="md"
           />
           <Typography color={colors.foreground.tertiary} variant="smallRegular">
             {landMark}

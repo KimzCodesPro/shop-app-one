@@ -19,6 +19,7 @@ const useStyles = () => {
       borderWidth: 1,
       borderColor: colors.border.default,
       borderRadius: radius.full,
+      gap: spacing.space4.width,
     },
     confirmBtn: {
       marginTop: spacing.space24.height,

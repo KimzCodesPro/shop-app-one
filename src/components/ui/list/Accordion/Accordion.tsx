@@ -1,4 +1,3 @@
-import { CHEVRON_ICON_SIZE } from "./constants";
 import Icon from "@/components/icons";
 import { useState } from "react";
 import { Pressable, View } from "react-native";
@@ -31,7 +30,7 @@ const Accordion = ({ items, style }: AccordionProps) => {
               </Typography>
               <Icon
                 name={isExpanded ? "chevron-up" : "chevron-down"}
-                size={CHEVRON_ICON_SIZE}
+                size="lg"
                 color={colors.foreground.tertiary}
               />
             </View>

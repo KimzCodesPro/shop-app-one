@@ -1,13 +1,7 @@
-import { ScreenLayout } from "@/components/ui/layout";
-import { TopBar } from "@/components/ui/navigations";
-import { Text } from "react-native";
+import { HomeScreen } from "@/features/home";
 
 const HomePage = () => {
-  return (
-    <ScreenLayout hasTabBar renderTopBar={() => <TopBar title="Home" />}>
-      <Text>index</Text>
-    </ScreenLayout>
-  );
+  return <HomeScreen />;
 };
 
 export default HomePage;

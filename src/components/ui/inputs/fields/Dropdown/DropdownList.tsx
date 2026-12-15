@@ -1,4 +1,3 @@
-import { OPTION_CHECK_ICON_SIZE } from "./constants";
 import Icon from "@/components/icons/Icon";
 import useTheme from "@/hooks/useTheme";
 import { Pressable } from "react-native";
@@ -33,7 +32,7 @@ const DropdownList = ({
               {option.label}
             </Typography>
             {isSelected && (
-              <Icon name="check" size={OPTION_CHECK_ICON_SIZE} color={colors.primary.base} />
+              <Icon name="check" size="lg" color={colors.primary.base} />
             )}
           </Pressable>
         );

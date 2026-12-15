@@ -1,6 +1,5 @@
 import Icon from "@/components/icons";
 import { View } from "react-native";
-import { BADGE_ICON_SIZE } from "./constants";
 import { IconBadgeProps } from "./types";
 import useStyles from "./useStyles";
 
@@ -11,7 +10,7 @@ const IconBadge = ({ iconName, style, variant = "info" }: IconBadgeProps) => {
     <View style={[styles.container, style]}>
       <Icon
         name={iconName}
-        size={BADGE_ICON_SIZE}
+        size="lg"
         color={iconColors[variant]}
       />
     </View>

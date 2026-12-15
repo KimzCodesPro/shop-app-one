@@ -1,5 +1,4 @@
 import { Typography } from "@/components/ui/typography";
-import { BUTTON_ICON_SIZE } from "./constants";
 
 import Icon from "@/components/icons";
 import { ActivityIndicator, Pressable } from "react-native";
@@ -34,7 +33,7 @@ const Button = ({
         <ActivityIndicator size="small" color={typographyColor} />
       ) : (
         icon && (
-          <Icon name={icon} size={BUTTON_ICON_SIZE} color={typographyColor} />
+          <Icon name={icon} size="lg" color={typographyColor} />
         )
       )}
       <Typography variant={typographyVariant} color={typographyColor}>

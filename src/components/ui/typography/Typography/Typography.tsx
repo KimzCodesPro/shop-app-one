@@ -8,6 +8,7 @@ const Typography = ({
   style,
   color,
   textTransform,
+  textDecorationLine,
   forceLanguage,
   textAlign = "left",
   ...props
@@ -18,7 +19,7 @@ const Typography = ({
     <Text
       style={[
         typographyStyles[variant],
-        { color, textTransform, textAlign },
+        { color, textTransform, textAlign, textDecorationLine },
         style,
       ]}
       {...props}

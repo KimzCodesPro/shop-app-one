@@ -1,4 +1,3 @@
-import { TRAILING_ICON_SIZE } from "./constants";
 import Icon from "@/components/icons";
 import { View } from "react-native";
 import { Typography } from "../../typography";
@@ -22,7 +21,7 @@ const RowNavTrailing = ({ trailing, trailingValue }: RowNavTrailingProps) => {
       )}
       <Icon
         name="chevron-right"
-        size={TRAILING_ICON_SIZE}
+        size="lg"
         color={colors.foreground.tertiary}
         flipOnRTL
       />
