@@ -27,7 +27,12 @@ const HomeTab = ({ slides, products, brands }: HomeTabProps) => {
               title={item.title}
               shopName={item.shopName}
               imgSrc={item.img}
-              onPress={() => {}}
+              onPress={() =>
+                router.push({
+                  pathname: "/products",
+                  params: { filterBy: "promotion", filterValue: item.title },
+                })
+              }
             />
           )}
         />
