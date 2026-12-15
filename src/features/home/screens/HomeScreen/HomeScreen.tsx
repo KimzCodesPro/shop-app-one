@@ -29,8 +29,8 @@ const HomeScreen = () => {
           imgSrc={userSample}
           unReadNotifications={true}
           onUserPress={() => router.navigate("/")}
-          onFavoritePress={() => router.push("/")}
-          onNotificationPress={() => router.push("/")}
+          onFavoritePress={() => router.push("/favorites")}
+          onNotificationPress={() => router.push("/notifications")}
         />
       </Gutter>
 

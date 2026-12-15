@@ -15,6 +15,7 @@ import ChevronUp from "./ChevronUp";
 import CircleCheck from "./CircleCheck";
 import Close from "./Close";
 import CreditCard from "./CreditCard";
+import CreditCardRefund from "./CreditCardRefund";
 import Discount from "./Discount";
 import DotsVertical from "./DotsVertical";
 import Download from "./Download";
@@ -67,6 +68,7 @@ const icons = {
   check: Check,
   "circle-check": CircleCheck,
   "credit-card": CreditCard,
+  "credit-card-refund": CreditCardRefund,
   "shopping-cart": ShopingCart,
   "shopping-bag": ShoppingBag,
   truck: Truck,

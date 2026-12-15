@@ -167,7 +167,15 @@
       "home_TabHome": "الرئيسية",
       "products_title": "المنتجات",
       "brands_count": "{{count}} ماركة",
-      "brands_title": "الماركات"
+      "brands_title": "الماركات",
+      "favorites_title": "المفضلة",
+      "notification_title": "الإشعارات",
+      "notification_emptyTitle": "لا توجد إشعارات بعد",
+      "notification_emptyDesc": "كل شيء على ما يرام! سنخبرك عند وصول أي جديد.",
+      "notification_timeNow": "الآن",
+      "notification_time1h": "منذ ساعة",
+      "notification_time1d": "منذ يوم",
+      "notification_time2d": "منذ يومين"
     }
   },
   "en": {
@@ -338,7 +346,15 @@
       "home_TabHome": "Home",
       "products_title": "Products",
       "brands_count": "{{count}} Brand",
-      "brands_title": "Brands"
+      "brands_title": "Brands",
+      "favorites_title": "Favorites",
+      "notification_title": "Notification",
+      "notification_emptyTitle": "No Notifications Yet",
+      "notification_emptyDesc": "You're all caught up! We'll let you know when something new arrives.",
+      "notification_timeNow": "now",
+      "notification_time1h": "1h ago",
+      "notification_time1d": "1d ago",
+      "notification_time2d": "2d ago"
     }
   }
 }
