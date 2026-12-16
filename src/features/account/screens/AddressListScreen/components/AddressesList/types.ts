@@ -1,4 +1,5 @@
 import { AddressTypes } from "@/components/ui/card/AddressCard/types";
+import type { StyleProp, ViewStyle } from "react-native";
 
 export type AddressItemInfo = {
   id: string;
@@ -15,4 +16,5 @@ export type AddressListProps = {
   items: AddressItemInfo[];
   selectedItem: string;
   onPress: (id: string) => void;
+  style?: StyleProp<ViewStyle>;
 };

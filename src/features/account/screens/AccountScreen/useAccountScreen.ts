@@ -69,9 +69,17 @@ const useAccountScreen = () => {
   // theme handler
 
   const themeOptions: ThemeOption[] = [
-    { label: t("account_settingThemeLight"), value: "light", image: themeLight },
+    {
+      label: t("account_settingThemeLight"),
+      value: "light",
+      image: themeLight,
+    },
     { label: t("account_settingThemeDark"), value: "dark", image: themeDark },
-    { label: t("account_settingThemeSystem"), value: "system", image: themeSystem },
+    {
+      label: t("account_settingThemeSystem"),
+      value: "system",
+      image: themeSystem,
+    },
   ];
 
   const selectedThemeLabel =
@@ -117,6 +125,15 @@ const useAccountScreen = () => {
           trailing: "chevron",
           onPress: () => {
             router.push("/(protected)/account/addressList");
+          },
+        },
+        {
+          variant: "default",
+          icon: "credit-card",
+          title: t("common_paymentMethods"),
+          trailing: "chevron",
+          onPress: () => {
+            router.push("/(protected)/account/paymentMethods");
           },
         },
         {

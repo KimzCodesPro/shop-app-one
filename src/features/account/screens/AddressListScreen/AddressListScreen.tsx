@@ -5,6 +5,7 @@ import { TopBar } from "@/components/ui/navigations";
 import AddressDetails from "./components/AddressDetails/AddressDetails";
 import AddressesList from "./components/AddressesList/AddressesList";
 import addressesList from "@/mockData/addresses";
+import styles from "./addressListScreenStyles";
 import useAddressListScreen from "./useAddressListScreen";
 
 export default function AddressListScreen() {
@@ -27,6 +28,7 @@ export default function AddressListScreen() {
       >
         <VerticalScrollView>
           <AddressesList
+            style={styles.list}
             items={addressesList}
             selectedItem={selectedItemId}
             onPress={AddressOpenFullInfoHandler}

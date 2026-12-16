@@ -5,3 +5,4 @@ export { default as EditPorfileScreen } from "./screens/EditPorfileScreen/EditPo
 export { default as HelpAndSupportScreen } from "./screens/HelpAndSupportScreen/HelpAndSupportScreen";
 export { default as LegalAndPoliciesScreen } from "./screens/LegalAndPoliciesScreen/LegalAndPoliciesScreen";
 export { default as AddNewAddressScreen } from "./screens/AddNewAddressScreen/AddNewAddressScreen";
+export { default as PaymentMethodsScreen } from "./screens/PaymentMethodsScreen/PaymentMethodsScreen";

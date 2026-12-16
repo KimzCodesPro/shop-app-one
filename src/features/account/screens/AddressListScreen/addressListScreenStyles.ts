@@ -3,7 +3,7 @@ import { StyleSheet } from "react-native";
 
 const styles = StyleSheet.create({
   list: {
-    marginBottom: spacing.space16.height,
+    gap: spacing.space16.height,
   },
 });
 
