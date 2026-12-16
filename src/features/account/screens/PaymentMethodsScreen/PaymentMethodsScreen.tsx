@@ -8,6 +8,7 @@ import usePaymentMethodsScreen from "./usePaymentMethodsScreen";
 const PaymentMethodsScreen = () => {
   const {
     t,
+    router,
     selectedPaymentMethodId,
     defaultPaymentMethodId,
     paymentMethodsList,
@@ -37,7 +38,12 @@ const PaymentMethodsScreen = () => {
             }}
           />
         </VerticalScrollView>
-        <Button title={t("common_addNewCard")} onPress={() => {}} />
+        <Button
+          title={t("common_addNewCard")}
+          onPress={() => {
+            router.push("/account/addNewPaymentMethod");
+          }}
+        />
       </ScreenLayout>
       <BottomSheet
         ref={paymentBottomSheetRef}
