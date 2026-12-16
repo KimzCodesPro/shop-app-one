@@ -11,7 +11,7 @@ const useStyles = () => {
     defaultIndecator: {
       position: "absolute",
       top: VS(5),
-      left: HS(5),
+      start: HS(5),
       width: HS(17),
       height: VS(17),
       backgroundColor: colors.primary.base,
