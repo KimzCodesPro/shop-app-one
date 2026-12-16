@@ -6,7 +6,7 @@ import { StatusBillProps } from "./types";
 import useStyles from "./useStyles";
 
 const StatusBill = ({
-  iconName,
+  icon,
   variant = "filled",
   label,
   color,
@@ -15,9 +15,7 @@ const StatusBill = ({
   const { styles, typographyColor } = useStyles(color, variant);
   return (
     <View style={[styles.container, style]}>
-      {iconName && (
-        <Icon name={iconName} size="xs" color={typographyColor} />
-      )}
+      {icon && <Icon name={icon} size="xs" color={typographyColor} />}
       <Typography
         variant="xsmallBold"
         color={typographyColor}

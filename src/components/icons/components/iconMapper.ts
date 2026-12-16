@@ -15,6 +15,7 @@ import ChevronUp from "./ChevronUp";
 import CircleCheck from "./CircleCheck";
 import Close from "./Close";
 import CreditCard from "./CreditCard";
+import CreditCardRefund from "./CreditCardRefund";
 import Discount from "./Discount";
 import DotsVertical from "./DotsVertical";
 import Download from "./Download";
@@ -24,6 +25,7 @@ import FileText from "./FileText";
 import Heart from "./Heart";
 import HeartFilled from "./HeartFilled";
 import Help from "./Help";
+import History from "./History";
 import Home from "./Home";
 import ImageOff from "./ImageOff";
 import InfoCircle from "./InfoCircle";
@@ -67,6 +69,7 @@ const icons = {
   check: Check,
   "circle-check": CircleCheck,
   "credit-card": CreditCard,
+  "credit-card-refund": CreditCardRefund,
   "shopping-cart": ShopingCart,
   "shopping-bag": ShoppingBag,
   truck: Truck,
@@ -98,6 +101,7 @@ const icons = {
   "chevron-right": ChevronRight,
   "chevron-left": ChevronLeft,
   trash: Trash,
+  history: History,
 } as const;
 
 export default icons;

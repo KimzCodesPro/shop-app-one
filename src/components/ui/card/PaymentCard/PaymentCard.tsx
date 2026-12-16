@@ -14,7 +14,7 @@ const PaymentCard = ({
   style,
 }: PaymentCardProps) => {
   const formattedCardNumber = `•••• •••• •••• ${cardNumber}`;
-  const IconColors = isDefault ? "info" : variant;
+
   return (
     <InfoCard onPress={onPress} style={style} isSelected={isSelected}>
       <InfoCard.Leading
@@ -22,9 +22,9 @@ const PaymentCard = ({
         description={`${cardType} · Expires ${expiryDate}`}
       />
       <InfoCard.Trailing>
-        <IconBadge iconName="credit-card" variant={IconColors} />
+        <IconBadge icon="credit-card" variant={variant} />
         {isDefault && (
-          <StatusBill iconName="check" label="Default" color="info" />
+          <StatusBill icon="check" label="Default" color={variant} />
         )}
       </InfoCard.Trailing>
     </InfoCard>

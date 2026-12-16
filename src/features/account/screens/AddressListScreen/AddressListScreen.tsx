@@ -1,19 +1,22 @@
-import { BottomSheet } from "@/components/ui/overlay/";
 import { Button } from "@/components/ui/inputs";
 import { ScreenLayout, VerticalScrollView } from "@/components/ui/layout";
 import { TopBar } from "@/components/ui/navigations";
+import { BottomSheet } from "@/components/ui/overlay/";
+import addressesList from "@/mockData/addresses";
+import styles from "./addressListScreenStyles";
 import AddressDetails from "./components/AddressDetails/AddressDetails";
 import AddressesList from "./components/AddressesList/AddressesList";
-import addressesList from "./components/AddressesList/data";
 import useAddressListScreen from "./useAddressListScreen";
 
 export default function AddressListScreen() {
   const {
     t,
     router,
-    selectedItemId,
+    defaultAddressId,
+    selectedAddressId,
     addressBottomSheetRef,
     AddressOpenFullInfoHandler,
+    addressBottomSheetDismissHandler,
     selectedAddressInfo,
     deleteAddressHandler,
     editAddressHandler,
@@ -27,8 +30,10 @@ export default function AddressListScreen() {
       >
         <VerticalScrollView>
           <AddressesList
+            style={styles.list}
             items={addressesList}
-            selectedItem={selectedItemId}
+            selectedItem={selectedAddressId}
+            defaultItem={defaultAddressId}
             onPress={AddressOpenFullInfoHandler}
           />
         </VerticalScrollView>
@@ -41,22 +46,27 @@ export default function AddressListScreen() {
       </ScreenLayout>
       <BottomSheet
         ref={addressBottomSheetRef}
-        bottomSheetProps={{ snapPoints: ["59%"] }}
+        bottomSheetProps={{
+          snapPoints: ["59%"],
+          onDismiss: addressBottomSheetDismissHandler,
+        }}
         title={t("account_addressDetailTitle")}
       >
         <BottomSheet.Content>
-          <AddressDetails
-            type={selectedAddressInfo.type}
-            governorate={selectedAddressInfo.governorate}
-            streetName={selectedAddressInfo.streetName}
-            buildingNum={selectedAddressInfo.buildingNum}
-            city={selectedAddressInfo.city}
-            floorNum={selectedAddressInfo.floorNum}
-            landMark={selectedAddressInfo.landMark}
-            editHandler={editAddressHandler}
-            deleteHandler={deleteAddressHandler}
-            setAsDefaultHandler={setAddressAsDefaultHandler}
-          />
+          {selectedAddressInfo && (
+            <AddressDetails
+              type={selectedAddressInfo.type}
+              governorate={selectedAddressInfo.governorate}
+              streetName={selectedAddressInfo.streetName}
+              buildingNum={selectedAddressInfo.buildingNum}
+              city={selectedAddressInfo.city}
+              floorNum={selectedAddressInfo.floorNum}
+              landMark={selectedAddressInfo.landMark}
+              editHandler={editAddressHandler}
+              deleteHandler={deleteAddressHandler}
+              setAsDefaultHandler={setAddressAsDefaultHandler}
+            />
+          )}
         </BottomSheet.Content>
       </BottomSheet>
     </>

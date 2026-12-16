@@ -1,31 +1,31 @@
 import { BottomSheetRef } from "@/components/ui/overlay";
 import { useTranslation } from "@/hooks";
+import addressesList from "@/mockData/addresses";
 import { useRouter } from "expo-router";
 import { useRef, useState } from "react";
-import addressesList from "./components/AddressesList/data";
 
 const useAddressListScreen = () => {
   const router = useRouter();
 
   const addressBottomSheetRef = useRef<BottomSheetRef | null>(null);
 
-  const [selectedItemId, seSelectedItemId] = useState<string>("1");
-  const [currentOpenedAddress, setCurrentOpenedAddress] = useState<
-    string | null
-  >(null);
+  const [defaultAddressId, setDefaultAddressId] = useState<string>("1");
+  const [selectedAddressId, setSelectedAddressId] = useState<string | null>(
+    null,
+  );
 
-  const selectedAddressInfo =
-    addressesList.find((item) => item.id === currentOpenedAddress) ??
-    addressesList[0];
+  const selectedAddressInfo = addressesList.find(
+    (item) => item.id === selectedAddressId,
+  );
 
   const AddressOpenFullInfoHandler = (id: string) => {
-    setCurrentOpenedAddress(id);
+    setSelectedAddressId(id);
     addressBottomSheetRef.current?.present();
   };
 
   const setAddressAsDefaultHandler = () => {
-    if (currentOpenedAddress) {
-      seSelectedItemId(currentOpenedAddress);
+    if (selectedAddressId) {
+      setDefaultAddressId(selectedAddressId);
       addressBottomSheetRef.current?.dismiss();
     }
   };
@@ -38,14 +38,20 @@ const useAddressListScreen = () => {
     addressBottomSheetRef.current?.dismiss();
   };
 
+  const addressBottomSheetDismissHandler = () => {
+    setSelectedAddressId(null);
+  };
+
   const { t } = useTranslation();
 
   return {
     t,
     router,
-    selectedItemId,
+    selectedAddressId,
+    defaultAddressId,
     addressBottomSheetRef,
     AddressOpenFullInfoHandler,
+    addressBottomSheetDismissHandler,
     selectedAddressInfo,
     deleteAddressHandler,
     editAddressHandler,

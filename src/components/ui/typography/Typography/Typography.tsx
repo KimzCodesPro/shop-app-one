@@ -11,7 +11,7 @@ const Typography = ({
   textDecorationLine,
   forceLanguage,
   textAlign = "left",
-  ...props
+  ...reset
 }: TypographyProps) => {
   const typographyStyles = useFontStyles(forceLanguage);
 
@@ -22,7 +22,7 @@ const Typography = ({
         { color, textTransform, textAlign, textDecorationLine },
         style,
       ]}
-      {...props}
+      {...reset}
     >
       {children}
     </Text>

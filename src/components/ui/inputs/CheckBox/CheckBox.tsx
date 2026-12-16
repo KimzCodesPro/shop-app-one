@@ -3,8 +3,8 @@ import { Pressable, View } from "react-native";
 import { CheckBoxProps } from "./types";
 import useStyles from "./useStyles";
 
-const CheckBox = ({ isSelected, disabled, onChange, style }: CheckBoxProps) => {
-  const { styles, colors } = useStyles(isSelected, disabled);
+const CheckBox = ({ isChecked, disabled, onChange, style }: CheckBoxProps) => {
+  const { styles, colors } = useStyles(isChecked, disabled);
 
   return (
     <Pressable
@@ -12,7 +12,7 @@ const CheckBox = ({ isSelected, disabled, onChange, style }: CheckBoxProps) => {
       disabled={disabled}
       style={[styles.container, style]}
     >
-      {isSelected && (
+      {isChecked && (
         <View style={styles.indicator}>
           <Icon name="check" size="sm" color={colors.foreground.contrast} />
         </View>

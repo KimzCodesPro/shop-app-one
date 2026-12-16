@@ -10,6 +10,7 @@ import useStyles from "./useStyles";
 const ProductCard = ({
   style,
   imgSrc,
+  imageHeight = "small",
   productName,
   price,
   discountPrice,
@@ -17,7 +18,7 @@ const ProductCard = ({
   isFavorite = false,
   onPress,
 }: ProductCardProps) => {
-  const { styles, colors } = useStyles();
+  const { styles, colors } = useStyles(imageHeight);
 
   const handleToggleFavorite = () => {};
 

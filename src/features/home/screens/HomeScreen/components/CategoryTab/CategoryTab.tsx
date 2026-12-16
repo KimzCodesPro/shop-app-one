@@ -1,21 +1,32 @@
-import { View } from "react-native";
+import { Gutter } from "@/components/ui/layout";
+import { useRouter } from "expo-router";
 import CategoryCard from "../CategoryCard/CategoryCard";
 import styles from "./CategoryTabStyles";
 import type { CategoryTabProps } from "./types";
 
 const CategoryTab = ({ categories }: CategoryTabProps) => {
+  const router = useRouter();
+
   return (
-    <View style={styles.container}>
+    <Gutter style={styles.container}>
       {categories.map((category) => (
         <CategoryCard
           key={category.id}
           categoryName={category.categoryName}
           productsCount={category.productsCount}
           imgSrc={category.img}
-          onPress={() => {}}
+          onPress={() =>
+            router.push({
+              pathname: "/products",
+              params: {
+                filterBy: "category",
+                filterValue: category.categoryName,
+              },
+            })
+          }
         />
       ))}
-    </View>
+    </Gutter>
   );
 };
 

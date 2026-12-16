@@ -3,7 +3,7 @@ import Svg, { Path } from "react-native-svg";
 import { IconBase } from "../types";
 const { HS, VS } = scalingMethods;
 
-function Star({ size = 24, color, style }: IconBase) {
+function Star({ size = 24, color, strokeWidth = 1.5, style }: IconBase) {
   return (
     <Svg
       width={HS(size)}
@@ -11,7 +11,7 @@ function Star({ size = 24, color, style }: IconBase) {
       viewBox="0 0 24 24"
       fill={color}
       stroke={color}
-      strokeWidth={1.5}
+      strokeWidth={strokeWidth}
       strokeLinecap="round"
       strokeLinejoin="round"
       style={style}

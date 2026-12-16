@@ -7,6 +7,7 @@ export type AddressCardProps = {
   address: string;
   type: AddressTypes;
   isSelected?: boolean;
+  isDefault?: boolean;
   onPress?: () => void;
   style?: StyleProp<ViewStyle>;
 };
