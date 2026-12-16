@@ -5,17 +5,22 @@ import { AddressListProps } from "./types";
 const AddressesList = ({
   items,
   selectedItem,
+  defaultItem,
   onPress,
   style,
 }: AddressListProps) => {
   const renderItems = items.map((item) => {
+    const isDefault = defaultItem === item.id;
+    const isSelected = selectedItem === item.id;
+
     return (
       <AddressCard
         key={item.id}
         city={item.governorate}
         address={`${item.buildingNum} ${item.streetName}, ${item.city}`}
         type={item.type}
-        isSelected={selectedItem === item.id}
+        isSelected={isSelected}
+        isDefault={isDefault}
         onPress={() => onPress(item.id)}
       />
     );

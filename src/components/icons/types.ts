@@ -7,6 +7,7 @@ export type IconSize = keyof typeof ICON_SIZES;
 
 export type IconBase = {
   size?: number;
+  strokeWidth?: number;
   color?: ColorValue;
   style?: StyleProp<ViewStyle>;
 };

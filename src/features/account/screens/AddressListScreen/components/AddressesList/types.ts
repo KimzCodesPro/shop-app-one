@@ -14,7 +14,8 @@ export type AddressItemInfo = {
 
 export type AddressListProps = {
   items: AddressItemInfo[];
-  selectedItem: string;
+  selectedItem: string | null;
+  defaultItem: string;
   onPress: (id: string) => void;
   style?: StyleProp<ViewStyle>;
 };

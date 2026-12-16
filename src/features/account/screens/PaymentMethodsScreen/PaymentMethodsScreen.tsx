@@ -54,18 +54,20 @@ const PaymentMethodsScreen = () => {
         title={t("account_paymentDetailTitle")}
       >
         <BottomSheet.Content>
-          <PaymentMethodDetails
-            cardType={selectedPaymentMethodInfo?.cardType}
-            cardNumber={selectedPaymentMethodInfo?.cardNumber}
-            expiryDate={selectedPaymentMethodInfo?.expiryDate}
-            cardHolderName={selectedPaymentMethodInfo?.cardHolderName}
-            setAsDefaultHandler={() =>
-              setPaymentMethodAsDefaultHandler(selectedPaymentMethodInfo?.id)
-            }
-            deleteHandler={() =>
-              deletePaymentMethodHandler(selectedPaymentMethodInfo?.id)
-            }
-          />
+          {selectedPaymentMethodInfo && (
+            <PaymentMethodDetails
+              cardType={selectedPaymentMethodInfo?.cardType}
+              cardNumber={selectedPaymentMethodInfo?.cardNumber}
+              expiryDate={selectedPaymentMethodInfo?.expiryDate}
+              cardHolderName={selectedPaymentMethodInfo?.cardHolderName}
+              setAsDefaultHandler={() =>
+                setPaymentMethodAsDefaultHandler(selectedPaymentMethodInfo?.id)
+              }
+              deleteHandler={() =>
+                deletePaymentMethodHandler(selectedPaymentMethodInfo?.id)
+              }
+            />
+          )}
         </BottomSheet.Content>
       </BottomSheet>
     </>

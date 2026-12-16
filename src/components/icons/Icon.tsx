@@ -4,7 +4,14 @@ import iconMapper from "./components/iconMapper";
 import { ICON_SIZES } from "./constants";
 import { IconProps } from "./types";
 
-const Icon = ({ name, size = "lg", color, style, flipOnRTL }: IconProps) => {
+const Icon = ({
+  name,
+  size = "lg",
+  color,
+  style,
+  strokeWidth,
+  flipOnRTL,
+}: IconProps) => {
   const { direction } = useTranslation();
 
   const IconComponent = iconMapper[name];
@@ -23,6 +30,7 @@ const Icon = ({ name, size = "lg", color, style, flipOnRTL }: IconProps) => {
     <IconComponent
       size={ICON_SIZES[size]}
       color={color}
+      strokeWidth={strokeWidth}
       style={[style, { transform: [{ scaleX: shouldFlip ? -1 : 1 }] }]}
     />
   );

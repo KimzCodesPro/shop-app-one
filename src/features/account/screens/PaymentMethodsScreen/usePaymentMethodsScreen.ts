@@ -18,9 +18,9 @@ const usePaymentMethodsScreen = () => {
     string | null
   >(null);
 
-  const selectedPaymentMethodInfo =
-    paymentMethodsList.find((item) => item.id === selectedPaymentMethodId) ??
-    paymentMethodsList[0];
+  const selectedPaymentMethodInfo = paymentMethodsList.find(
+    (item) => item.id === selectedPaymentMethodId,
+  );
 
   const paymentMethodOpenFullInfoHandler = (id: string) => {
     setSelectedPaymentMethodId(id);

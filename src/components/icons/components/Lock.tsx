@@ -3,7 +3,7 @@ import Svg, { Path } from "react-native-svg";
 import { IconBase } from "../types";
 const { HS, VS } = scalingMethods;
 
-function Lock({ size = 24, color, style }: IconBase) {
+function Lock({ size = 24, color, strokeWidth = 1.5, style }: IconBase) {
   return (
     <Svg
       width={HS(size)}
@@ -11,7 +11,7 @@ function Lock({ size = 24, color, style }: IconBase) {
       viewBox="0 0 24 24"
       fill="none"
       stroke={color}
-      strokeWidth={1.5}
+      strokeWidth={strokeWidth}
       strokeLinecap="round"
       strokeLinejoin="round"
       style={style}
