@@ -7,15 +7,18 @@ import type { PaymentMethodsListProps } from "./types";
 const PaymentMethodsList = ({
   items,
   selectedItem,
+  defaultItem,
   onPress,
   style,
 }: PaymentMethodsListProps) => {
-  console.log(selectedItem);
   const { t } = useTranslation();
+
   const renderItems = items.map((item) => {
     const { label, color } = CARD_TYPE_CONFIG[item.cardType];
-    const isDefault = item.id === selectedItem;
-    console.log(color);
+
+    const isSelected = item.id === selectedItem;
+    const isDefault = item.id === defaultItem;
+
     return (
       <PaymentCard
         key={item.id}
@@ -24,7 +27,7 @@ const PaymentMethodsList = ({
         expiryDate={item.expiryDate}
         variant={color}
         isDefault={isDefault}
-        isSelected={isDefault}
+        isSelected={isSelected}
         onPress={() => onPress(item.id)}
       />
     );

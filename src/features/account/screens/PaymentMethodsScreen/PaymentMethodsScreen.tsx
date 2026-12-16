@@ -8,11 +8,13 @@ import usePaymentMethodsScreen from "./usePaymentMethodsScreen";
 const PaymentMethodsScreen = () => {
   const {
     t,
+    selectedPaymentMethodId,
+    defaultPaymentMethodId,
     paymentMethodsList,
     selectedPaymentMethodInfo,
-    defaultPaymentMethodId,
     paymentBottomSheetRef,
     paymentMethodOpenFullInfoHandler,
+    paymentBottomSheetDismissHandler,
     setPaymentMethodAsDefaultHandler,
     deletePaymentMethodHandler,
   } = usePaymentMethodsScreen();
@@ -28,7 +30,8 @@ const PaymentMethodsScreen = () => {
           <PaymentMethodsList
             style={styles.list}
             items={paymentMethodsList}
-            selectedItem={defaultPaymentMethodId}
+            selectedItem={selectedPaymentMethodId}
+            defaultItem={defaultPaymentMethodId}
             onPress={(id) => {
               paymentMethodOpenFullInfoHandler(id);
             }}
@@ -38,7 +41,10 @@ const PaymentMethodsScreen = () => {
       </ScreenLayout>
       <BottomSheet
         ref={paymentBottomSheetRef}
-        bottomSheetProps={{ snapPoints: ["42%"] }}
+        bottomSheetProps={{
+          snapPoints: ["42%"],
+          onDismiss: paymentBottomSheetDismissHandler,
+        }}
         title={t("account_paymentDetailTitle")}
       >
         <BottomSheet.Content>

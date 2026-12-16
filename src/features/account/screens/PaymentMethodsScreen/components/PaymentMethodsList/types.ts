@@ -13,7 +13,8 @@ type PaymentMethodItemInfo = {
 
 export type PaymentMethodsListProps = {
   items: readonly PaymentMethodItemInfo[];
-  selectedItem: string;
+  defaultItem: string;
+  selectedItem: string | null;
   onPress: (id: string) => void;
   style?: StyleProp<ViewStyle>;
 };

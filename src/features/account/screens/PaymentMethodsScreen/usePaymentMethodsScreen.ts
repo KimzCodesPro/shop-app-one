@@ -38,6 +38,10 @@ const usePaymentMethodsScreen = () => {
     paymentBottomSheetRef.current?.dismiss();
   };
 
+  const paymentBottomSheetDismissHandler = () => {
+    setSelectedPaymentMethodId(null);
+  };
+
   return {
     t,
     router,
@@ -45,6 +49,7 @@ const usePaymentMethodsScreen = () => {
     selectedPaymentMethodInfo,
     paymentBottomSheetRef,
     paymentMethodOpenFullInfoHandler,
+    paymentBottomSheetDismissHandler,
     selectedPaymentMethodId,
     defaultPaymentMethodId,
     setPaymentMethodAsDefaultHandler,
