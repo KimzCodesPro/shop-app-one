@@ -8,6 +8,7 @@ import usePaymentMethodsScreen from "./usePaymentMethodsScreen";
 const PaymentMethodsScreen = () => {
   const {
     t,
+    direction,
     router,
     selectedPaymentMethodId,
     defaultPaymentMethodId,
@@ -48,7 +49,7 @@ const PaymentMethodsScreen = () => {
       <BottomSheet
         ref={paymentBottomSheetRef}
         bottomSheetProps={{
-          snapPoints: ["42%"],
+          snapPoints: [direction === "rtl" ? "45%" : "42%"],
           onDismiss: paymentBottomSheetDismissHandler,
         }}
         title={t("account_paymentDetailTitle")}

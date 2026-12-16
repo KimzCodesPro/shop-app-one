@@ -11,6 +11,7 @@ import useAddressListScreen from "./useAddressListScreen";
 export default function AddressListScreen() {
   const {
     t,
+    direction,
     router,
     defaultAddressId,
     selectedAddressId,
@@ -47,7 +48,7 @@ export default function AddressListScreen() {
       <BottomSheet
         ref={addressBottomSheetRef}
         bottomSheetProps={{
-          snapPoints: ["59%"],
+          snapPoints: [direction === "rtl" ? "65%" : "59%"],
           onDismiss: addressBottomSheetDismissHandler,
         }}
         title={t("account_addressDetailTitle")}

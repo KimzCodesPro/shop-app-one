@@ -42,10 +42,11 @@ const useAddressListScreen = () => {
     setSelectedAddressId(null);
   };
 
-  const { t } = useTranslation();
+  const { t, direction } = useTranslation();
 
   return {
     t,
+    direction,
     router,
     selectedAddressId,
     defaultAddressId,
