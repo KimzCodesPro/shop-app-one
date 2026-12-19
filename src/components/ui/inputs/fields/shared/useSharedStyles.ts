@@ -2,8 +2,8 @@ import { radius, spacing } from "@/constants";
 import { useFontStyles, useTheme } from "@/hooks";
 import { scalingMethods } from "@/utils";
 import { Platform, StyleSheet } from "react-native";
-import { fieldStatusColor } from "./helpers";
-import { StatusType } from "./sharedTypes";
+import { fieldStatusColor } from "./shared.helpers";
+import { StatusType } from "./shared.types";
 const { HS, VS } = scalingMethods;
 
 const useSharedStyles = (currentStatus: StatusType) => {

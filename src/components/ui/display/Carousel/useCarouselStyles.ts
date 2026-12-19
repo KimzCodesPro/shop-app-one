@@ -1,7 +1,7 @@
 import { spacing } from "@/constants";
 import { StyleSheet } from "react-native";
 
-const useStyles = () => {
+const useCarouselStyles = () => {
   const styles = StyleSheet.create({
     carousel: {
       width: "100%",
@@ -16,4 +16,4 @@ const useStyles = () => {
   return { styles };
 };
 
-export default useStyles;
+export default useCarouselStyles;

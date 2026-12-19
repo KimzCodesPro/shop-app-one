@@ -1,8 +1,8 @@
 import { Gutter } from "@/components/ui/layout";
 import { useRouter } from "expo-router";
 import CategoryCard from "../CategoryCard/CategoryCard";
-import styles from "./CategoryTabStyles";
-import type { CategoryTabProps } from "./types";
+import styles from "./CategoryTab.styles";
+import type { CategoryTabProps } from "./CategoryTab.types";
 
 const CategoryTab = ({ categories }: CategoryTabProps) => {
   const router = useRouter();

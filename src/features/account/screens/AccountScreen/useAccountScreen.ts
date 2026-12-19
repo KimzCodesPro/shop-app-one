@@ -5,8 +5,8 @@ import { useTranslation, useUserPreferences } from "@/hooks";
 import { Language, Theme } from "@/types";
 import { useRouter } from "expo-router";
 import { useRef, useState } from "react";
-import { PageNavigationList } from "./components/NavigationList/types";
-import { ThemeOption } from "./components/ThemeRadioGroup/types";
+import { PageNavigationList } from "./components/NavigationList/NavigationList.types";
+import { ThemeOption } from "./components/ThemeRadioGroup/ThemeRadioGroup.types";
 
 const useAccountScreen = () => {
   const [logoutVisible, setLogoutVisible] = useState(false);

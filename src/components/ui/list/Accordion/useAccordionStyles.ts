@@ -4,7 +4,7 @@ import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
 const { HS } = scalingMethods;
 
-const useStyles = () => {
+const useAccordionStyles = () => {
   const colors = useTheme();
   const styles = StyleSheet.create({
     container: {
@@ -29,4 +29,4 @@ const useStyles = () => {
   return { colors, styles };
 };
 
-export default useStyles;
+export default useAccordionStyles;

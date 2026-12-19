@@ -8,7 +8,7 @@ import { useTheme, useTranslation } from "@/hooks";
 import { useRouter } from "expo-router";
 import { useRef } from "react";
 import { View } from "react-native";
-import styles from "./verificationScreenStyles";
+import styles from "./VerificationScreen.styles";
 
 const VerificationScreen = () => {
   const router = useRouter();

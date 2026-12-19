@@ -1,12 +1,12 @@
 import { radius } from "@/constants";
 import { useTheme } from "@/hooks";
-import { StatusVariant } from "@/types/theme";
+import { StatusVariant } from "@/types/theme.types";
 import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
-import { statusHaloColor } from "./helpers";
+import { statusHaloColor } from "./StatusHalo.helpers";
 const { HS, VS } = scalingMethods;
 
-const useStyles = (variant: StatusVariant) => {
+const useStatusHaloStyles = (variant: StatusVariant) => {
   const colors = useTheme();
   const colorVariant = statusHaloColor(colors)[variant];
 
@@ -32,4 +32,4 @@ const useStyles = (variant: StatusVariant) => {
   return { styles, colors };
 };
 
-export default useStyles;
+export default useStatusHaloStyles;

@@ -4,7 +4,7 @@ import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
 const { HS, VS } = scalingMethods;
 
-const useStyles = (isSelected?: boolean) => {
+const useInfoCardStyles = (isSelected?: boolean) => {
   const colors = useTheme();
 
   const styles = StyleSheet.create({
@@ -40,4 +40,4 @@ const useStyles = (isSelected?: boolean) => {
   return { styles, colors };
 };
 
-export default useStyles;
+export default useInfoCardStyles;

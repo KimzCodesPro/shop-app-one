@@ -1,7 +1,7 @@
 import { fonts } from "@/constants";
 import BaseRenderHtml from "@native-html/render";
 import { useWindowDimensions } from "react-native";
-import { RenderHtmlProps } from "./types";
+import { RenderHtmlProps } from "./RenderHtml.types";
 
 const systemFonts = [...Object.values(fonts.en), ...Object.values(fonts.ar)];
 

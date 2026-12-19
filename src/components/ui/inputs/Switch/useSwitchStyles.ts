@@ -5,7 +5,7 @@ import { StyleSheet } from "react-native";
 
 const { HS, VS } = scalingMethods;
 
-const useStyles = (enabled: boolean, disabled?: boolean) => {
+const useSwitchStyles = (enabled: boolean, disabled?: boolean) => {
   const colors = useTheme();
   const styles = StyleSheet.create({
     track: {
@@ -30,4 +30,4 @@ const useStyles = (enabled: boolean, disabled?: boolean) => {
   return { colors, styles };
 };
 
-export default useStyles;
+export default useSwitchStyles;

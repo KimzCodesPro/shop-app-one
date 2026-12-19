@@ -2,10 +2,10 @@ import { radius, spacing } from "@/constants";
 import { useTheme } from "@/hooks";
 import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
-import { rowNavColor } from "./helpers";
+import { rowNavColor } from "./RowNav.helpers";
 const { HS, VS } = scalingMethods;
 
-const useStyles = () => {
+const useRowNavStyles = () => {
   const colors = useTheme();
 
   const rowNavItemColor = rowNavColor(colors);
@@ -39,4 +39,4 @@ const useStyles = () => {
   return { styles, colors, rowNavItemColor };
 };
 
-export default useStyles;
+export default useRowNavStyles;

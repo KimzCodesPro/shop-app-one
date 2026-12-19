@@ -4,7 +4,7 @@ import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
 const { VS, HS } = scalingMethods;
 
-const useStyles = () => {
+const useCarouselItemStyles = () => {
   const colors = useTheme();
   const styles = StyleSheet.create({
     container: {
@@ -33,4 +33,4 @@ const useStyles = () => {
   return { styles, colors };
 };
 
-export default useStyles;
+export default useCarouselItemStyles;

@@ -8,8 +8,8 @@ import { CATEGORIES_LIST } from "@/mockData/categories";
 import { PRODUCTS_LIST, PRODUCTS_SLIDES } from "@/mockData/products";
 import { useRouter } from "expo-router";
 import { Pressable } from "react-native";
-import { CategoryTab, Header, HomeTab } from "./components";
-import styles from "./homeScreenStyles";
+import { CategoryTab, HomeHeader, HomeTab } from "./components";
+import styles from "./HomeScreen.styles";
 
 const HomeScreen = () => {
   const { t } = useTranslation();
@@ -23,7 +23,7 @@ const HomeScreen = () => {
       contentContainerStyle={styles.container}
     >
       <Gutter>
-        <Header
+        <HomeHeader
           userName={t("home_greeting", { name: "Jonathan" })}
           meta={t("home_greetingSub")}
           imgSrc={userSample}

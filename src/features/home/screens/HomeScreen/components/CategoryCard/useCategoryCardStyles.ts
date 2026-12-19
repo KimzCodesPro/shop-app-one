@@ -4,7 +4,7 @@ import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
 const { VS } = scalingMethods;
 
-const useStyles = () => {
+const useCategoryCardStyles = () => {
   const colors = useTheme();
 
   const styles = StyleSheet.create({
@@ -30,4 +30,4 @@ const useStyles = () => {
   return { styles, colors };
 };
 
-export default useStyles;
+export default useCategoryCardStyles;

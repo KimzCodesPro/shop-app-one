@@ -8,8 +8,8 @@ import {
 import { ComponentProps, useEffect, useMemo, useRef } from "react";
 import { BackHandler, View } from "react-native";
 import { Typography } from "../../typography";
-import { AppBottomSheetProps } from "./types";
-import useStyles from "./useStyles";
+import { AppBottomSheetProps } from "./AppBottomSheet.types";
+import useAppBottomSheetStyles from "./useAppBottomSheetStyles";
 
 const AppBottomSheet = (props: AppBottomSheetProps) => {
   const {
@@ -21,7 +21,7 @@ const AppBottomSheet = (props: AppBottomSheetProps) => {
     backDropPressBehavior = "close",
   } = props;
 
-  const { styles } = useStyles();
+  const { styles } = useAppBottomSheetStyles();
 
   const snapPoints = useMemo(() => ["25%", "50%"], []);
 
@@ -84,7 +84,7 @@ const AppBottomSheet = (props: AppBottomSheetProps) => {
 };
 
 const Content = ({ style, children, ...rest }: ComponentProps<typeof View>) => {
-  const { styles } = useStyles();
+  const { styles } = useAppBottomSheetStyles();
   return (
     <View style={[styles.content, styles.contentContainer, style]} {...rest}>
       {children}
@@ -97,7 +97,7 @@ const Scroll = ({
   children,
   ...rest
 }: ComponentProps<typeof BottomSheetScrollView>) => {
-  const { styles } = useStyles();
+  const { styles } = useAppBottomSheetStyles();
   return (
     <BottomSheetScrollView
       style={[styles.content, style]}
@@ -113,7 +113,7 @@ const FlatList = ({
   style,
   ...rest
 }: ComponentProps<typeof BottomSheetFlatList>) => {
-  const { styles } = useStyles();
+  const { styles } = useAppBottomSheetStyles();
   return (
     <BottomSheetFlatList
       style={[styles.content, style]}

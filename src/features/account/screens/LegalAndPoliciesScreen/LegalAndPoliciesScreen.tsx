@@ -2,7 +2,7 @@ import { RenderHtml } from "@/components/ui/display";
 import { ScreenLayout } from "@/components/ui/layout";
 import { TopBar } from "@/components/ui/navigations";
 import { useTranslation } from "@/hooks";
-import useStyles from "./useStyles";
+import useLegalAndPoliciesScreenStyles from "./useLegalAndPoliciesScreenStyles";
 
 const source = {
   html: `
@@ -19,7 +19,7 @@ const source = {
 
 const LegalAndPoliciesScreen = () => {
   const { t } = useTranslation();
-  const { styles } = useStyles();
+  const { styles } = useLegalAndPoliciesScreenStyles();
   return (
     <ScreenLayout
       scrollable

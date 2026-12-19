@@ -4,11 +4,11 @@ import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
 const { HS, VS } = scalingMethods;
 
-const useStyles = () => {
+const useAddressCardStyles = () => {
   const colors = useTheme();
 
   const styles = StyleSheet.create({
-    defaultIndecator: {
+    defaultIndicator: {
       position: "absolute",
       top: VS(5),
       start: HS(5),
@@ -24,4 +24,4 @@ const useStyles = () => {
   return { styles, colors };
 };
 
-export default useStyles;
+export default useAddressCardStyles;

@@ -1,7 +1,7 @@
 import { IconBadge } from "../../display";
-import { StatusBill } from "../../feedback";
+import { StatusPill } from "../../feedback";
 import InfoCard from "../InfoCard/InfoCard";
-import { PaymentCardProps } from "./types";
+import { PaymentCardProps } from "./PaymentCard.types";
 
 const PaymentCard = ({
   cardNumber,
@@ -24,7 +24,7 @@ const PaymentCard = ({
       <InfoCard.Trailing>
         <IconBadge icon="credit-card" variant={variant} />
         {isDefault && (
-          <StatusBill icon="check" label="Default" color={variant} />
+          <StatusPill icon="check" label="Default" color={variant} />
         )}
       </InfoCard.Trailing>
     </InfoCard>

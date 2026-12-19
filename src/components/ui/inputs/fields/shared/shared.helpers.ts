@@ -1,5 +1,5 @@
 import { ThemePalette } from "@/types";
-import { StatusType } from "./sharedTypes";
+import { StatusType } from "./shared.types";
 
 export const fieldStatusColor = (colors: ThemePalette) =>
   ({

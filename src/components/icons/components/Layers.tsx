@@ -1,6 +1,6 @@
 import { scalingMethods } from "@/utils";
 import Svg, { Path } from "react-native-svg";
-import { IconBase } from "../types";
+import { IconBase } from "../Icon.types";
 const { HS, VS } = scalingMethods;
 
 function Layers({ size = 24, color, strokeWidth = 1.5, style }: IconBase) {

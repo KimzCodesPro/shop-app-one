@@ -2,7 +2,7 @@ import { Brand } from "@/components/ui/display";
 import { ScreenLayout } from "@/components/ui/layout";
 import { TopBar } from "@/components/ui/navigations";
 import { FlashList } from "@shopify/flash-list";
-import styles from "./brandsScreenStyles";
+import styles from "./BrandsScreen.styles";
 import useBrandsScreen from "./useBrandsScreen";
 
 const COLUMN_ALIGN = ["flex-start", "center", "flex-end"] as const;

@@ -1,10 +1,10 @@
 import { useTheme } from "@/hooks";
 import { StyleSheet } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { CONTENT_BOTTOM_GAP, SIDE_PADDING, TOP_BAR_GAP } from "./constant";
-import { UseStylesArgs } from "./types";
+import { CONTENT_BOTTOM_GAP, SIDE_PADDING, TOP_BAR_GAP } from "./ScreenLayout.constants";
+import { UseStylesArgs } from "./ScreenLayout.types";
 
-const useStyles = ({
+const useScreenLayoutStyles = ({
   hasTopBar,
   hasTabBar,
   paddingSides,
@@ -57,4 +57,4 @@ const useStyles = ({
   };
 };
 
-export default useStyles;
+export default useScreenLayoutStyles;

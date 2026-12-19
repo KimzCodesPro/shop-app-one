@@ -2,9 +2,9 @@ import { View } from "react-native";
 import { Button } from "../../inputs";
 import { Typography } from "../../typography";
 import StatusHalo from "../StatusHalo/StatusHalo";
-import { EMPTY_STATE_ICONS } from "./constants";
-import { EmptyStateProps } from "./types";
-import useStyles from "./useStyles";
+import { EMPTY_STATE_ICONS } from "./EmptyState.constants";
+import { EmptyStateProps } from "./EmptyState.types";
+import useEmptyStateStyles from "./useEmptyStateStyles";
 
 const EmptyState = ({
   title,
@@ -14,7 +14,7 @@ const EmptyState = ({
   style,
   actionBtn,
 }: EmptyStateProps) => {
-  const { styles, colors } = useStyles();
+  const { styles, colors } = useEmptyStateStyles();
 
   return (
     <View style={[styles.container, style]}>

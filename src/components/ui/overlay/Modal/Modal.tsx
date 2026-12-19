@@ -1,8 +1,8 @@
 import Icon from "@/components/icons";
 import { Pressable, Modal as RNModal, View } from "react-native";
 import { Typography } from "../../typography";
-import { ModalProps } from "./types";
-import useStyles from "./useStyles";
+import { ModalProps } from "./Modal.types";
+import useModalStyles from "./useModalStyles";
 
 const Modal = ({
   title,
@@ -11,7 +11,7 @@ const Modal = ({
   closeModal,
   children,
 }: ModalProps) => {
-  const { styles, colors } = useStyles();
+  const { styles, colors } = useModalStyles();
   return (
     <RNModal visible={visible} animationType="fade" transparent={true}>
       <View style={styles.backDrop}>

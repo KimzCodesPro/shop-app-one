@@ -5,7 +5,7 @@ import { StyleSheet } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 const { HS, VS } = scalingMethods;
 
-const useStyles = () => {
+const useAppBottomSheetStyles = () => {
   const colors = useTheme();
   const insets = useSafeAreaInsets();
 
@@ -66,4 +66,4 @@ const useStyles = () => {
   return { colors, styles };
 };
 
-export default useStyles;
+export default useAppBottomSheetStyles;

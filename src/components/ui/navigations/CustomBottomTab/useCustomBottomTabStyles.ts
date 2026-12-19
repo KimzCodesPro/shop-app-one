@@ -5,7 +5,7 @@ import { StyleSheet } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 const { HS, VS } = scalingMethods;
 
-const useStyle = (isFocused?: boolean) => {
+const useCustomBottomTabStyles = (isFocused?: boolean) => {
   const colors = useTheme();
   const insets = useSafeAreaInsets();
 
@@ -60,4 +60,4 @@ const useStyle = (isFocused?: boolean) => {
     focusedColor,
   };
 };
-export default useStyle;
+export default useCustomBottomTabStyles;

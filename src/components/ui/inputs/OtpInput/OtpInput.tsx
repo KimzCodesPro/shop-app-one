@@ -2,8 +2,8 @@ import { OtpInput as RNOtpInput } from "react-native-otp-entry";
 
 import { useTranslation } from "@/hooks";
 import { Typography } from "../../typography";
-import { OtpInputProps } from "./types";
-import useStyles from "./useStyles";
+import { OtpInputProps } from "./OtpInput.types";
+import useOtpInputStyles from "./useOtpInputStyles";
 
 const OtpInput = ({
   onFocus,
@@ -13,7 +13,7 @@ const OtpInput = ({
   verifyFailed,
   numberOfDigits = 4,
 }: OtpInputProps) => {
-  const { styles, colors } = useStyles(verifyFailed);
+  const { styles, colors } = useOtpInputStyles(verifyFailed);
   const { t } = useTranslation();
   return (
     <>

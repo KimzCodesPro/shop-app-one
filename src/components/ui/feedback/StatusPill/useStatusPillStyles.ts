@@ -3,19 +3,19 @@ import { useTheme } from "@/hooks";
 import { StatusVariant } from "@/types";
 import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
-import { VARIANT_TO_SCHEMA } from "./constants";
-import { statusBillColor } from "./helpers";
-import { StatusBillVariant } from "./types";
+import { VARIANT_TO_SCHEMA } from "./StatusPill.constants";
+import { statusPillColor } from "./StatusPill.helpers";
+import { StatusPillVariant } from "./StatusPill.types";
 const { HS } = scalingMethods;
 
-const useStyles = (
+const useStatusPillStyles = (
   StatusVariant: Exclude<StatusVariant, "secondary">,
-  variant: StatusBillVariant,
+  variant: StatusPillVariant,
 ) => {
   const colors = useTheme();
 
   const { borderColor, backgroundColor, typographyColor } =
-    statusBillColor(colors)[VARIANT_TO_SCHEMA[variant]][StatusVariant];
+    statusPillColor(colors)[VARIANT_TO_SCHEMA[variant]][StatusVariant];
 
   const styles = StyleSheet.create({
     container: {
@@ -35,4 +35,4 @@ const useStyles = (
   return { colors, styles, typographyColor };
 };
 
-export default useStyles;
+export default useStatusPillStyles;

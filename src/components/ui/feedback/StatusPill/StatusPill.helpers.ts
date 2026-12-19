@@ -1,6 +1,6 @@
 import { ThemePalette } from "@/types";
 
-export const statusBillColor = (colors: ThemePalette) =>
+export const statusPillColor = (colors: ThemePalette) =>
   ({
     outline: {
       success: {

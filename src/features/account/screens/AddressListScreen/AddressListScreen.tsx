@@ -3,7 +3,7 @@ import { ScreenLayout, VerticalScrollView } from "@/components/ui/layout";
 import { TopBar } from "@/components/ui/navigations";
 import { BottomSheet } from "@/components/ui/overlay/";
 import addressesList from "@/mockData/addresses";
-import styles from "./addressListScreenStyles";
+import styles from "./AddressListScreen.styles";
 import AddressDetails from "./components/AddressDetails/AddressDetails";
 import AddressesList from "./components/AddressesList/AddressesList";
 import useAddressListScreen from "./useAddressListScreen";

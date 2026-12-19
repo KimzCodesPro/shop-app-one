@@ -1,10 +1,10 @@
 import spacing from "@/constants/spacing";
 import { useTheme } from "@/hooks";
 import { StyleSheet } from "react-native";
-import { ITEM_HORIZONTAL_SPACE } from "./constant";
-import { ItemHorizontalSpace } from "./types";
+import { ITEM_HORIZONTAL_SPACE } from "./Section.constants";
+import { ItemHorizontalSpace } from "./Section.types";
 
-const useStyles = (itemHorizontalSpace?: ItemHorizontalSpace) => {
+const useSectionStyles = (itemHorizontalSpace?: ItemHorizontalSpace) => {
   const colors = useTheme();
 
   const styles = StyleSheet.create({
@@ -17,4 +17,4 @@ const useStyles = (itemHorizontalSpace?: ItemHorizontalSpace) => {
   return { styles, colors };
 };
 
-export default useStyles;
+export default useSectionStyles;

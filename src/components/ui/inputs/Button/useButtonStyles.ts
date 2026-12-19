@@ -2,11 +2,11 @@ import { opacity, radius, spacing } from "@/constants";
 import { useTheme } from "@/hooks";
 import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
-import { buttonVariantColor } from "./helpers";
-import { SizeType, VariantType } from "./types";
+import { buttonVariantColor } from "./Button.helpers";
+import { SizeType, VariantType } from "./Button.types";
 const { VS } = scalingMethods;
 
-const useStyles = (
+const useButtonStyles = (
   variant: VariantType,
   size?: SizeType,
   disabled?: boolean,
@@ -36,4 +36,4 @@ const useStyles = (
   return { styles, typographyColor: currentVariantColors.typography };
 };
 
-export default useStyles;
+export default useButtonStyles;

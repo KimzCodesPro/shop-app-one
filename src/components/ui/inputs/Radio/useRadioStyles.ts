@@ -4,7 +4,7 @@ import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
 const { HS, VS } = scalingMethods;
 
-const useStyle = (isSelected: boolean, disabled?: boolean) => {
+const useRadioStyles = (isSelected: boolean, disabled?: boolean) => {
   const colors = useTheme();
 
   const styles = StyleSheet.create({
@@ -31,4 +31,4 @@ const useStyle = (isSelected: boolean, disabled?: boolean) => {
   return { styles };
 };
 
-export default useStyle;
+export default useRadioStyles;

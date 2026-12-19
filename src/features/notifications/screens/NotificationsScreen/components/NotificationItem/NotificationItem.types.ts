@@ -1,5 +1,5 @@
 import { StyleProp, ViewStyle } from "react-native";
-import { NOTIFICATION_ICON } from "./constants";
+import { NOTIFICATION_ICON } from "./NotificationItem.constants";
 
 export type NotificationItemProps = {
   type: keyof typeof NOTIFICATION_ICON;

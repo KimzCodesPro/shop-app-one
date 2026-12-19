@@ -1,8 +1,8 @@
 import Icon from "@/components/icons";
 import { Pressable, View } from "react-native";
 import { Typography } from "../../typography";
-import { CustomBottomTabButtonProps } from "./types";
-import useStyle from "./useStyles";
+import { CustomBottomTabButtonProps } from "./CustomBottomTab.types";
+import useCustomBottomTabStyles from "./useCustomBottomTabStyles";
 
 const MAX_BADGE_COUNT = 9;
 
@@ -17,7 +17,7 @@ const CustomBottomTabButton = ({
   style: _style,
   ...rest
 }: CustomBottomTabButtonProps) => {
-  const { styles, focusedColor, colors } = useStyle(isFocused);
+  const { styles, focusedColor, colors } = useCustomBottomTabStyles(isFocused);
 
   const badgeLabel = badge ? `${label}, ${badge}` : label;
   const displayBadge = badge > MAX_BADGE_COUNT ? `${MAX_BADGE_COUNT}+` : badge;

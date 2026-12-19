@@ -4,8 +4,8 @@ import { View } from "react-native";
 import { Carousel, CarouselRef } from "react-native-reanimated-carousel";
 
 import PaginationDot from "./PaginationDot/PaginationDot";
-import type { CarouselProps } from "./types";
-import useStyles from "./useStyles";
+import type { CarouselProps } from "./Carousel.types";
+import useCarouselStyles from "./useCarouselStyles";
 
 const { VS } = scalingMethods;
 
@@ -21,7 +21,7 @@ const RNCarousel = <T,>({
 }: CarouselProps<T>) => {
   const ref = useRef<CarouselRef>(null);
   const [activeIndex, setActiveIndex] = useState(0);
-  const { styles } = useStyles();
+  const { styles } = useCarouselStyles();
 
   return (
     <View>

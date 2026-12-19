@@ -1,9 +1,9 @@
 import { View } from "react-native";
-import { DividerProps } from "./types";
-import useStyles from "./useStyles";
+import { DividerProps } from "./Divider.types";
+import useDividerStyles from "./useDividerStyles";
 
 const Divider = ({ space = "none", style }: DividerProps) => {
-  const { styles } = useStyles(space);
+  const { styles } = useDividerStyles(space);
 
   return <View style={[styles.container, style]} />;
 };

@@ -3,7 +3,7 @@ import { ScreenLayout } from "@/components/ui/layout";
 import { TopBar } from "@/components/ui/navigations";
 import { Typography } from "@/components/ui/typography";
 import { FlashList } from "@shopify/flash-list";
-import styles from "./newArrivalsScreenStyles";
+import styles from "./NewArrivalsScreen.styles";
 import useNewArrivalsScreen from "./useNewArrivalsScreen";
 
 const NewArrivalsScreen = () => {

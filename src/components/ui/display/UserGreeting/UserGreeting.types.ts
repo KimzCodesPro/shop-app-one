@@ -1,5 +1,5 @@
 import { StyleProp, ViewStyle } from "react-native";
-import { Sizes } from "../Avatar/types";
+import { Sizes } from "../Avatar/Avatar.types";
 
 export const avatarSizeMap: Record<"sm" | "lg", Exclude<Sizes, "lg">> = {
   sm: "sm",

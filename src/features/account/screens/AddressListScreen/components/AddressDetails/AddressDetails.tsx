@@ -2,16 +2,16 @@ import {
   addressColorMapping,
   addressIcon,
   addressLabel,
-} from "@/components/ui/card/AddressCard/constant";
+} from "@/components/ui/card/AddressCard/AddressCard.constants";
 import { useTheme, useTranslation } from "@/hooks";
 import Icon from "@/components/icons";
 import { IconBadge } from "@/components/ui/display";
-import { StatusBill } from "@/components/ui/feedback";
+import { StatusPill } from "@/components/ui/feedback";
 import { Typography } from "@/components/ui/typography";
 import { Button } from "@/components/ui/inputs";
 import { Pressable, View } from "react-native";
-import styles from "./AddressDetailsStyles";
-import { AddressDetailsProps } from "./types";
+import styles from "./AddressDetails.styles";
+import { AddressDetailsProps } from "./AddressDetails.types";
 
 const AddressDetails = ({
   type,
@@ -34,7 +34,7 @@ const AddressDetails = ({
   return (
     <>
       <View style={styles.header}>
-        <StatusBill
+        <StatusPill
           icon={statusIcon}
           color={statusColor}
           label={statusLabel}

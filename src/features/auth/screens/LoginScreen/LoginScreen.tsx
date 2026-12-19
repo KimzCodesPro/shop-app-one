@@ -11,8 +11,8 @@ import { useTheme, useTranslation } from "@/hooks";
 import { useRouter } from "expo-router";
 import { useRef } from "react";
 import { View } from "react-native";
-import { Header } from "../../components";
-import styles from "./loginScreenStyles";
+import { AuthHeader } from "../../components";
+import styles from "./LoginScreen.styles";
 
 const LoginScreen = () => {
   const router = useRouter();
@@ -32,7 +32,7 @@ const LoginScreen = () => {
         contentContainerStyle={styles.container}
       >
         <LanguageSwitcher style={styles.languageSwitcher} />
-        <Header title={t("auth_loginTitle")} subtitle={t("auth_loginSub")} />
+        <AuthHeader title={t("auth_loginTitle")} subtitle={t("auth_loginSub")} />
         <View style={styles.formContainer}>
           <TextInput
             icon="mail"

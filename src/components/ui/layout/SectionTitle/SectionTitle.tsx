@@ -1,9 +1,9 @@
 import { Typography } from "@/components/ui/typography";
 import { View } from "react-native";
-import { SectionTitleProps } from "./types";
-import useStyles from "./useStyles";
+import { SectionTitleProps } from "./SectionTitle.types";
+import useSectionTitleStyles from "./useSectionTitleStyles";
 const SectionTitle = ({ title, actionBtn, style }: SectionTitleProps) => {
-  const { colors, styles } = useStyles();
+  const { colors, styles } = useSectionTitleStyles();
 
   return (
     <View style={[styles.container, style]}>

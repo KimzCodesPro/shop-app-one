@@ -41,7 +41,7 @@ import Palette from "./Palette";
 import Search from "./Search";
 import Shield from "./Shield";
 import ShieldX from "./ShieldX";
-import ShopingCart from "./ShopingCart";
+import ShoppingCart from "./ShoppingCart";
 import ShoppingBag from "./ShoppingBag";
 import Star from "./Star";
 import Trash from "./Trash";
@@ -70,7 +70,7 @@ const icons = {
   "circle-check": CircleCheck,
   "credit-card": CreditCard,
   "credit-card-refund": CreditCardRefund,
-  "shopping-cart": ShopingCart,
+  "shopping-cart": ShoppingCart,
   "shopping-bag": ShoppingBag,
   truck: Truck,
   "arrow-left": ArrowLeft,

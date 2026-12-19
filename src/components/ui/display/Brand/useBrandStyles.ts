@@ -5,7 +5,7 @@ import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
 const { HS, VS } = scalingMethods;
 
-const useStyles = () => {
+const useBrandStyles = () => {
   const colors = useTheme();
 
   const styles = StyleSheet.create({
@@ -23,4 +23,4 @@ const useStyles = () => {
   return { styles, colors };
 };
 
-export default useStyles;
+export default useBrandStyles;

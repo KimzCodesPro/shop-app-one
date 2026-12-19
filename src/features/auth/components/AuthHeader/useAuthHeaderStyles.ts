@@ -2,7 +2,7 @@ import { spacing } from "@/constants";
 import { useTheme } from "@/hooks";
 import { StyleSheet } from "react-native";
 
-const useStyles = () => {
+const useAuthHeaderStyles = () => {
   const colors = useTheme();
   const styles = StyleSheet.create({
     container: {
@@ -13,4 +13,4 @@ const useStyles = () => {
   return { styles, colors };
 };
 
-export default useStyles;
+export default useAuthHeaderStyles;

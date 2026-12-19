@@ -1,11 +1,11 @@
 import { useTheme } from "@/hooks";
 import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
-import { DIVIDER_SPACE } from "./constants";
-import { DividerSpace } from "./types";
+import { DIVIDER_SPACE } from "./Divider.constants";
+import { DividerSpace } from "./Divider.types";
 const { VS } = scalingMethods;
 
-const useStyles = (space: DividerSpace) => {
+const useDividerStyles = (space: DividerSpace) => {
   const colors = useTheme();
 
   const styles = StyleSheet.create({
@@ -19,4 +19,4 @@ const useStyles = (space: DividerSpace) => {
   return { styles, colors };
 };
 
-export default useStyles;
+export default useDividerStyles;

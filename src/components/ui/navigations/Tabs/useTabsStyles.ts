@@ -2,7 +2,7 @@ import spacing from "@/constants/spacing";
 import { useTheme } from "@/hooks";
 import { StyleSheet } from "react-native";
 
-const useStyles = () => {
+const useTabsStyles = () => {
   const colors = useTheme();
 
   const styles = StyleSheet.create({
@@ -30,4 +30,4 @@ const useStyles = () => {
   return { styles, colors };
 };
 
-export default useStyles;
+export default useTabsStyles;

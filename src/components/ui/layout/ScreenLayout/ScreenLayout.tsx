@@ -1,8 +1,8 @@
 import { View } from "react-native";
 import DismissKeyboard from "../DismissKeyboard/DismissKeyboard";
 import VerticalScrollView from "../VerticalScrollView/VerticalScrollView";
-import { ScreenLayoutProps } from "./types";
-import useStyle from "./useStyles";
+import { ScreenLayoutProps } from "./ScreenLayout.types";
+import useScreenLayoutStyles from "./useScreenLayoutStyles";
 
 const ScreenLayout = ({
   hasTabBar = false,
@@ -16,7 +16,7 @@ const ScreenLayout = ({
   scrollProps,
   renderTopBar,
 }: ScreenLayoutProps) => {
-  const { styles } = useStyle({
+  const { styles } = useScreenLayoutStyles({
     hasTopBar: !!renderTopBar,
     hasTabBar,
     paddingSides,

@@ -4,7 +4,7 @@ import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
 const { HS, VS } = scalingMethods;
 
-const useStyles = () => {
+const useModalStyles = () => {
   const colors = useTheme();
   const styles = StyleSheet.create({
     backDrop: {
@@ -61,4 +61,4 @@ const useStyles = () => {
   return { styles, colors };
 };
 
-export default useStyles;
+export default useModalStyles;

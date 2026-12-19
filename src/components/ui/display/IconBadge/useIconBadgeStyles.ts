@@ -2,10 +2,10 @@ import { radius } from "@/constants";
 import { useTheme } from "@/hooks";
 import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
-import { iconBadgeColor } from "./helpers";
+import { iconBadgeColor } from "./IconBadge.helpers";
 const { HS, VS } = scalingMethods;
 
-const useStyles = () => {
+const useIconBadgeStyles = () => {
   const colors = useTheme();
 
   const iconColors = iconBadgeColor(colors);
@@ -24,4 +24,4 @@ const useStyles = () => {
   return { styles, colors, iconColors };
 };
 
-export default useStyles;
+export default useIconBadgeStyles;

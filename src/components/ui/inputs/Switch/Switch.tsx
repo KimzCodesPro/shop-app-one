@@ -1,9 +1,9 @@
 import { View } from "react-native";
-import { SwitchProps } from "./types";
-import useStyles from "./useStyles";
+import { SwitchProps } from "./Switch.types";
+import useSwitchStyles from "./useSwitchStyles";
 
 const Switch = ({ enabled, disabled, style }: SwitchProps) => {
-  const { styles } = useStyles(enabled, disabled);
+  const { styles } = useSwitchStyles(enabled, disabled);
 
   return (
     <View style={[styles.track, style]}>

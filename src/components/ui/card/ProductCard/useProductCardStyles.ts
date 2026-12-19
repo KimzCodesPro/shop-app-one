@@ -3,12 +3,12 @@ import spacing from "@/constants/spacing";
 import { useTheme } from "@/hooks";
 import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
-import { IMAGE_HEIGHT } from "./constants";
-import { ProductCardImageHeight } from "./types";
+import { IMAGE_HEIGHT } from "./ProductCard.constants";
+import { ProductCardImageHeight } from "./ProductCard.types";
 
 const { VS, HS } = scalingMethods;
 
-const useStyles = (imageHeight: ProductCardImageHeight) => {
+const useProductCardStyles = (imageHeight: ProductCardImageHeight) => {
   const colors = useTheme();
 
   const styles = StyleSheet.create({
@@ -59,4 +59,4 @@ const useStyles = (imageHeight: ProductCardImageHeight) => {
   return { styles, colors };
 };
 
-export default useStyles;
+export default useProductCardStyles;

@@ -3,10 +3,10 @@ import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { ICON_SIZES } from "@/components/icons";
-import { GLYPH_INSET } from "./constant";
+import { GLYPH_INSET } from "./TopBar.constants";
 const { VS, HS } = scalingMethods;
 
-const useStyles = () => {
+const useTopBarStyles = () => {
   const colors = useTheme();
   const insets = useSafeAreaInsets();
 
@@ -38,4 +38,4 @@ const useStyles = () => {
   return { colors, styles };
 };
 
-export default useStyles;
+export default useTopBarStyles;

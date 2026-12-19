@@ -1,9 +1,9 @@
 import { View } from "react-native";
-import { HomeCardProps } from "./types";
-import useStyles from "./useStyles";
+import { HomeCardProps } from "./HomeCard.types";
+import useHomeCardStyles from "./useHomeCardStyles";
 
 const HomeCard = ({ style }: HomeCardProps) => {
-  const { styles } = useStyles();
+  const { styles } = useHomeCardStyles();
 
   return <View style={[styles.container, style]} />;
 };

@@ -2,8 +2,8 @@ import { Pressable, View } from "react-native";
 
 import { Typography } from "../../typography";
 import Radio from "../Radio/Radio";
-import { RadioGroupProps } from "./types";
-import useStyles from "./useStyles";
+import { RadioGroupProps } from "./RadioGroup.types";
+import useRadioGroupStyles from "./useRadioGroupStyles";
 
 const RadioGroup = ({
   style,
@@ -11,7 +11,7 @@ const RadioGroup = ({
   selectedValue,
   onValueChange,
 }: RadioGroupProps) => {
-  const { styles, colors } = useStyles();
+  const { styles, colors } = useRadioGroupStyles();
 
   return (
     <View style={styles.container}>
