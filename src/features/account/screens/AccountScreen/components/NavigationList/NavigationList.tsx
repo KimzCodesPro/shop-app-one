@@ -3,7 +3,7 @@ import { RowNav } from "@/components/ui/list";
 import spacing from "@/constants/spacing";
 import useTheme from "@/hooks/useTheme";
 import { StyleSheet, View } from "react-native";
-import { PageNavigationList } from "./types";
+import { PageNavigationList } from "./NavigationList.types";
 
 const NavigationList = ({
   navigationList,

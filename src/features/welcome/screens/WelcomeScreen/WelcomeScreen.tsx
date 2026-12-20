@@ -5,8 +5,8 @@ import { useTranslation } from "@/hooks";
 import { useRouter } from "expo-router";
 import { View } from "react-native";
 import { CarouselItem } from "./components";
-import { LANDING_SLIDES } from "./data";
-import styles from "./welcomeScreenStyles";
+import { LANDING_SLIDES } from "@/mockData/landingSlides";
+import styles from "./WelcomeScreen.styles";
 
 const WelcomeScreen = () => {
   const { t } = useTranslation();

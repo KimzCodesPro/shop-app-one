@@ -2,11 +2,11 @@ import Icon from "@/components/icons";
 import { useTranslation } from "@/hooks";
 import { View } from "react-native";
 import { IconBadge } from "../../display";
-import { StatusBill } from "../../feedback";
+import { StatusPill } from "../../feedback";
 import InfoCard from "../InfoCard/InfoCard";
-import { addressColorMapping, addressIcon, addressLabel } from "./constant";
-import { AddressCardProps } from "./types";
-import useStyles from "./useStyles";
+import { addressColorMapping, addressIcon, addressLabel } from "./AddressCard.constants";
+import { AddressCardProps } from "./AddressCard.types";
+import useAddressCardStyles from "./useAddressCardStyles";
 
 const AddressCard = ({
   city,
@@ -18,15 +18,15 @@ const AddressCard = ({
   style,
 }: AddressCardProps) => {
   const { t } = useTranslation();
-  const { styles, colors } = useStyles();
+  const { styles, colors } = useAddressCardStyles();
   const colorSchema = addressColorMapping[type];
 
-  const StatusBillLabel = t(addressLabel[type]);
+  const StatusPillLabel = t(addressLabel[type]);
 
   return (
     <InfoCard onPress={onPress} style={style} isSelected={isSelected}>
       {isDefault && (
-        <View style={styles.defaultIndecator}>
+        <View style={styles.defaultIndicator}>
           <Icon
             name="check"
             color={colors.foreground.contrast}
@@ -39,9 +39,9 @@ const AddressCard = ({
       <InfoCard.Leading title={city} description={address} />
       <InfoCard.Trailing>
         <IconBadge icon="map-pin" variant={colorSchema} />
-        <StatusBill
+        <StatusPill
           icon={addressIcon[type]}
-          label={StatusBillLabel}
+          label={StatusPillLabel}
           color={colorSchema}
         />
       </InfoCard.Trailing>

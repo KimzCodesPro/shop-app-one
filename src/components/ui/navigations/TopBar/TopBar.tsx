@@ -2,12 +2,12 @@ import Icon from "@/components/icons";
 import { useRouter } from "expo-router";
 import { Pressable, View } from "react-native";
 import { Typography } from "../../typography";
-import { TopBarProps } from "./types";
-import useStyles from "./useStyles";
+import { TopBarProps } from "./TopBar.types";
+import useTopBarStyles from "./useTopBarStyles";
 
 const TopBar = ({ title, goBack, forceBack, actionBtn }: TopBarProps) => {
   const router = useRouter();
-  const { styles, colors } = useStyles();
+  const { styles, colors } = useTopBarStyles();
 
   const hasForceBack = !!forceBack;
 

@@ -2,15 +2,15 @@ import { Typography } from "@/components/ui/typography";
 import { Radio } from "@/components/ui/inputs";
 import { Image } from "expo-image";
 import { Pressable, View } from "react-native";
-import { ThemeRadioGroupProps } from "./types";
-import useStyles from "./useStyles";
+import { ThemeRadioGroupProps } from "./ThemeRadioGroup.types";
+import useThemeRadioGroupStyles from "./useThemeRadioGroupStyles";
 
 const ThemeRadioGroup = ({
   options,
   selectedValue,
   onValueChange,
 }: ThemeRadioGroupProps) => {
-  const { styles, colors } = useStyles();
+  const { styles, colors } = useThemeRadioGroupStyles();
 
   return (
     <View style={styles.container}>

@@ -1,9 +1,9 @@
 import { View } from "react-native";
-import { RadioProps } from "./types";
-import useStyles from "./useStyles";
+import { RadioProps } from "./Radio.types";
+import useRadioStyles from "./useRadioStyles";
 
 const Radio = ({ isSelected, disabled, style }: RadioProps) => {
-  const { styles } = useStyles(isSelected, disabled);
+  const { styles } = useRadioStyles(isSelected, disabled);
 
   return (
     <View style={[styles.indicator, style]}>

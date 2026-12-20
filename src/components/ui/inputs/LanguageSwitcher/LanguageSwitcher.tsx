@@ -8,12 +8,12 @@ import { BottomSheet, BottomSheetRef } from "../../overlay";
 import { Typography } from "../../typography";
 import Button from "../Button/Button";
 import RadioGroup from "../RadioGroup/RadioGroup";
-import { switcherTranslationKeys } from "./constants";
-import { LanguageSwitcherProps } from "./types";
-import useStyles from "./useStyles";
+import { switcherTranslationKeys } from "./LanguageSwitcher.constants";
+import { LanguageSwitcherProps } from "./LanguageSwitcher.types";
+import useLanguageSwitcherStyles from "./useLanguageSwitcherStyles";
 
 const LanguageSwitcher = ({ style }: LanguageSwitcherProps) => {
-  const { styles, colors } = useStyles();
+  const { styles, colors } = useLanguageSwitcherStyles();
   const { language, setLanguage: setLanguagePreference } = useUserPreferences();
   const { t } = useTranslation();
 

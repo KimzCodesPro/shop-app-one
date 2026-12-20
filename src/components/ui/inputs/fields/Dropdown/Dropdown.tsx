@@ -4,10 +4,10 @@ import { useRef, useState } from "react";
 import { Keyboard, Pressable } from "react-native";
 import { Typography } from "../../../typography";
 import FieldWrapper from "../shared/FieldWrapper";
-import { fieldCurrentStatus } from "../shared/helpers";
+import { fieldCurrentStatus } from "../shared/shared.helpers";
 import useSharedStyles from "../shared/useSharedStyles";
 import DropdownList from "./DropdownList";
-import { DropdownProps } from "./types";
+import { DropdownProps } from "./Dropdown.types";
 
 const Dropdown = ({
   label,

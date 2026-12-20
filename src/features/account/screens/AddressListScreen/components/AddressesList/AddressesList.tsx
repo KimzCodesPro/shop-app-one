@@ -1,6 +1,6 @@
 import { AddressCard } from "@/components/ui/card";
 import { View } from "react-native";
-import { AddressListProps } from "./types";
+import { AddressListProps } from "./AddressesList.types";
 
 const AddressesList = ({
   items,

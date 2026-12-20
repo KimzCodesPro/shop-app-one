@@ -5,7 +5,7 @@ import { Typography } from "@/components/ui/typography";
 import { useTheme, useTranslation } from "@/hooks";
 import { useRouter } from "expo-router";
 import { View } from "react-native";
-import styles from "./passwordChangedScreenStyles";
+import styles from "./PasswordChangedScreen.styles";
 
 const PasswordChangedScreen = () => {
   const colors = useTheme();

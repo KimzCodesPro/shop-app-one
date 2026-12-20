@@ -7,3 +7,4 @@ export { default as LegalAndPoliciesScreen } from "./screens/LegalAndPoliciesScr
 export { default as AddNewAddressScreen } from "./screens/AddNewAddressScreen/AddNewAddressScreen";
 export { default as PaymentMethodsScreen } from "./screens/PaymentMethodsScreen/PaymentMethodsScreen";
 export { default as AddNewPaymentMethodScreen } from "./screens/AddNewPaymentMethodScreen/AddNewPaymentMethodScreen";
+export { default as StoresYourFollowScreen } from "./screens/StoresYourFollowScreen/StoresYourFollowScreen";

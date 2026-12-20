@@ -2,7 +2,7 @@ import { ProductCard } from "@/components/ui/card";
 import { ScreenLayout } from "@/components/ui/layout";
 import { TopBar } from "@/components/ui/navigations";
 import { FlashList } from "@shopify/flash-list";
-import styles from "./favoritesScreenStyles";
+import styles from "./FavoritesScreen.styles";
 import useFavoritesScreen from "./useFavoritesScreen";
 
 const FavoritesScreen = () => {

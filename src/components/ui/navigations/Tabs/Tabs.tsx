@@ -2,12 +2,12 @@ import { useState } from "react";
 import { Pressable, View } from "react-native";
 import { Gutter } from "../../layout";
 import { Typography } from "../../typography";
-import { TabsProps } from "./types";
-import useStyles from "./useStyles";
+import { TabsProps } from "./Tabs.types";
+import useTabsStyles from "./useTabsStyles";
 
 const Tabs = ({ tabs, initialTab, onTabChange, style }: TabsProps) => {
   const [activeTab, setActiveTab] = useState(initialTab);
-  const { styles, colors } = useStyles();
+  const { styles, colors } = useTabsStyles();
 
   const handleTabPress = (tabPrefix: string) => {
     setActiveTab(tabPrefix);

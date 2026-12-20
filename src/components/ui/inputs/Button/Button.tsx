@@ -2,8 +2,8 @@ import { Typography } from "@/components/ui/typography";
 
 import Icon from "@/components/icons";
 import { ActivityIndicator, Pressable } from "react-native";
-import { ButtonProps } from "./types";
-import useStyles from "./useStyles";
+import { ButtonProps } from "./Button.types";
+import useButtonStyles from "./useButtonStyles";
 
 const Button = ({
   size,
@@ -19,7 +19,7 @@ const Button = ({
 
   const isDisabled = disabled || isLoading;
 
-  const { styles, typographyColor } = useStyles(variant, size, disabled);
+  const { styles, typographyColor } = useButtonStyles(variant, size, disabled);
 
   const typographyVariant = size === "sm" ? "smallBold" : "normalBold";
 

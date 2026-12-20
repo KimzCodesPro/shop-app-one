@@ -4,7 +4,7 @@ Read the exact versioned docs at https://docs.expo.dev/versions/v56.0.0/ before 
 
 # Components
 
-Every component is a folder with `<Name>.tsx`, `types.ts` and `useStyles.ts` (see `src/components/ui/inputs/Button/`).
+Every component is a folder with `<Name>.tsx`, `<Name>.types.ts` and `use<Name>Styles.ts` (see `src/components/ui/inputs/Button/`). Other files in the folder also carry the name: `<Name>.constants.ts`, `<Name>.helpers.ts`, and `<Name>.styles.ts` for a plain `StyleSheet` with no hook.
 
 When creating a new component, use the `new-component` skill, or run:
 

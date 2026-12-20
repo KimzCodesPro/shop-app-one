@@ -1,8 +1,8 @@
 import { View, ViewProps } from "react-native";
-import useStyles from "./useStyles";
+import useCustomBottomTabStyles from "./useCustomBottomTabStyles";
 
 const CustomBottomTab = ({ style, ...rest }: ViewProps) => {
-  const { styles } = useStyles();
+  const { styles } = useCustomBottomTabStyles();
 
   return (
     <View style={styles.safeAreaView}>

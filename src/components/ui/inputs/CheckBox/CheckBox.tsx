@@ -1,10 +1,10 @@
 import Icon from "@/components/icons";
 import { Pressable, View } from "react-native";
-import { CheckBoxProps } from "./types";
-import useStyles from "./useStyles";
+import { CheckBoxProps } from "./CheckBox.types";
+import useCheckBoxStyles from "./useCheckBoxStyles";
 
 const CheckBox = ({ isChecked, disabled, onChange, style }: CheckBoxProps) => {
-  const { styles, colors } = useStyles(isChecked, disabled);
+  const { styles, colors } = useCheckBoxStyles(isChecked, disabled);
 
   return (
     <Pressable

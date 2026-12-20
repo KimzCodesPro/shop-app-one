@@ -3,9 +3,9 @@ import Icon from "@/components/icons";
 import { Image } from "expo-image";
 import { Pressable, View } from "react-native";
 import { Typography } from "../../typography";
-import { calculateDiscountPercentage } from "./helper";
-import { ProductCardProps } from "./types";
-import useStyles from "./useStyles";
+import { calculateDiscountPercentage } from "./ProductCard.helpers";
+import { ProductCardProps } from "./ProductCard.types";
+import useProductCardStyles from "./useProductCardStyles";
 
 const ProductCard = ({
   style,
@@ -18,7 +18,7 @@ const ProductCard = ({
   isFavorite = false,
   onPress,
 }: ProductCardProps) => {
-  const { styles, colors } = useStyles(imageHeight);
+  const { styles, colors } = useProductCardStyles(imageHeight);
 
   const handleToggleFavorite = () => {};
 

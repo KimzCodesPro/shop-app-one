@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 /**
- * Scaffold a minimal component folder: <Name>.tsx, types.ts, useStyles.ts.
+ * Scaffold a minimal component folder: <Name>.tsx, <Name>.types.ts, use<Name>Styles.ts.
  *
  * Usage: npm run new-component -- <ComponentName> <location>
  * Example: npm run new-component -- ProductCard src/components/ui/card
@@ -51,27 +51,27 @@ if (fs.existsSync(componentDir)) {
 
 const files = {
   [`${name}.tsx`]: `import { View } from "react-native";
-import { ${name}Props } from "./types";
-import useStyles from "./useStyles";
+import { ${name}Props } from "./${name}.types";
+import use${name}Styles from "./use${name}Styles";
 
 const ${name} = ({ style }: ${name}Props) => {
-  const { styles } = useStyles();
+  const { styles } = use${name}Styles();
 
   return <View style={[styles.container, style]} />;
 };
 
 export default ${name};
 `,
-  "types.ts": `import { StyleProp, ViewStyle } from "react-native";
+  [`${name}.types.ts`]: `import { StyleProp, ViewStyle } from "react-native";
 
 export type ${name}Props = {
   style?: StyleProp<ViewStyle>;
 };
 `,
-  "useStyles.ts": `import { useTheme } from "@/hooks";
+  [`use${name}Styles.ts`]: `import { useTheme } from "@/hooks";
 import { StyleSheet } from "react-native";
 
-const useStyles = () => {
+const use${name}Styles = () => {
   const colors = useTheme();
 
   const styles = StyleSheet.create({
@@ -81,7 +81,7 @@ const useStyles = () => {
   return { styles, colors };
 };
 
-export default useStyles;
+export default use${name}Styles;
 `,
 };
 

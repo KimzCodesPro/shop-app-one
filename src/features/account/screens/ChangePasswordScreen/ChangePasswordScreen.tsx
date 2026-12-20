@@ -3,7 +3,7 @@ import { useTranslation } from "@/hooks";
 import { ScreenLayout } from "@/components/ui/layout";
 import { TopBar } from "@/components/ui/navigations";
 import { View } from "react-native";
-import styles from "./chnagePasswordStyles";
+import styles from "./ChangePasswordScreen.styles";
 
 const ChangePasswordScreen = () => {
   const { t } = useTranslation();

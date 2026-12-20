@@ -1,9 +1,9 @@
 import { Pressable } from "react-native";
-import { PaginationDotProps } from "./types";
-import useStyles from "./useStyles";
+import { PaginationDotProps } from "./PaginationDot.types";
+import usePaginationDotStyles from "./usePaginationDotStyles";
 
 const PaginationDot = ({ active, type, onPress }: PaginationDotProps) => {
-  const { styles } = useStyles(type);
+  const { styles } = usePaginationDotStyles(type);
 
   return (
     <Pressable

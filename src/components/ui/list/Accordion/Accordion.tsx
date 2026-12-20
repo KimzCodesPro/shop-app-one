@@ -2,12 +2,12 @@ import Icon from "@/components/icons";
 import { useState } from "react";
 import { Pressable, View } from "react-native";
 import { Typography } from "../../typography";
-import { AccordionProps } from "./types";
-import useStyles from "./useStyles";
+import { AccordionProps } from "./Accordion.types";
+import useAccordionStyles from "./useAccordionStyles";
 
 const Accordion = ({ items, style }: AccordionProps) => {
   const [expandedItem, setExpandedItem] = useState(0);
-  const { colors, styles } = useStyles();
+  const { colors, styles } = useAccordionStyles();
 
   const handlePress = (itemId: number) => {
     setExpandedItem((prev) => (prev === itemId ? 0 : itemId));

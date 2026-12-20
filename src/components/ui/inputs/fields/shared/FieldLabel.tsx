@@ -2,7 +2,7 @@ import { Typography } from "@/components/ui/typography";
 import { spacing } from "@/constants";
 import { useTheme } from "@/hooks";
 import { StyleSheet } from "react-native";
-import { FieldLabelProps } from "./sharedTypes";
+import { FieldLabelProps } from "./shared.types";
 
 const FieldLabel = ({ label }: FieldLabelProps) => {
   const colors = useTheme();

@@ -1,6 +1,6 @@
 ---
 name: new-component
-description: Scaffold a minimal React Native component folder (<Name>.tsx, types.ts, useStyles.ts) following the project's Button component pattern. Use when the user runs /new-component or asks to create a new component.
+description: Scaffold a minimal React Native component folder (<Name>.tsx, <Name>.types.ts, use<Name>Styles.ts) following the project's Button component pattern. Use when the user runs /new-component or asks to create a new component.
 argument-hint: <ComponentName> <location>
 ---
 
@@ -16,5 +16,5 @@ The templates live in `scripts/new-component.js`. Do not write the component fil
    ```sh
    npm run -s new-component -- <ComponentName> <location>
    ```
-   The script converts the name to PascalCase, refuses to overwrite an existing folder, creates `<Name>.tsx`, `types.ts` and `useStyles.ts`, and adds the export to `<location>/index.ts` if that file exists.
+   The script converts the name to PascalCase, refuses to overwrite an existing folder, creates `<Name>.tsx`, `<Name>.types.ts` and `use<Name>Styles.ts`, and adds the export to `<location>/index.ts` if that file exists.
 3. Report the created/updated paths the script prints. If it fails, show the error to the user.
