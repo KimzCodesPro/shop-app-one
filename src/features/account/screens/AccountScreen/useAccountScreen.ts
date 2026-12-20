@@ -138,6 +138,15 @@ const useAccountScreen = () => {
         },
         {
           variant: "default",
+          icon: "shopping-bag",
+          title: t("account_storesYouFollow"),
+          trailing: "chevron",
+          onPress: () => {
+            router.push("/account/storesYourFollow");
+          },
+        },
+        {
+          variant: "default",
           icon: "truck",
           title: t("account_rowMyOrders"),
           trailing: "chevron",
