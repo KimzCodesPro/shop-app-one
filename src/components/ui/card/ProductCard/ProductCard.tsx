@@ -1,9 +1,9 @@
 import { productPlaceholder } from "@/assets/images";
 import Icon from "@/components/icons";
+import { calculateDiscountPercentage, formatPrice } from "@/utils";
 import { Image } from "expo-image";
 import { Pressable, View } from "react-native";
 import { Typography } from "../../typography";
-import { calculateDiscountPercentage } from "./ProductCard.helpers";
 import { ProductCardProps } from "./ProductCard.types";
 import useProductCardStyles from "./useProductCardStyles";
 
@@ -71,7 +71,7 @@ const ProductCard = ({
       </View>
       <View style={styles.priceContainer}>
         <Typography variant="smallBold" color={colors.foreground.primary}>
-          ${discountPrice ? discountPrice : price}
+          {formatPrice(discountPrice ? discountPrice : price)}
         </Typography>
         {discountPrice && (
           <Typography
@@ -79,7 +79,7 @@ const ProductCard = ({
             variant="xsmallRegular"
             color={colors.foreground.secondary}
           >
-            ${price}
+            {formatPrice(price)}
           </Typography>
         )}
       </View>

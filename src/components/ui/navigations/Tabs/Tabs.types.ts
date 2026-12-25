@@ -8,6 +8,7 @@ type TabItem = {
 };
 
 export type TabsProps = {
+  withGutter?: boolean;
   tabs: TabItem[];
   initialTab: string;
   onTabChange?: (tabPrefix: string) => void;
