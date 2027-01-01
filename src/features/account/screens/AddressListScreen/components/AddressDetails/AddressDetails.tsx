@@ -1,8 +1,4 @@
-import {
-  addressColorMapping,
-  addressIcon,
-  addressLabel,
-} from "@/components/ui/card/AddressCard/AddressCard.constants";
+import { ADDRESS_TYPE_CONFIG } from "@/components/ui/card/AddressCard/AddressCard.constants";
 import { useTheme, useTranslation } from "@/hooks";
 import Icon from "@/components/icons";
 import { IconBadge } from "@/components/ui/display";
@@ -27,17 +23,15 @@ const AddressDetails = ({
 }: AddressDetailsProps) => {
   const colors = useTheme();
   const { t } = useTranslation();
-  const statusColor = addressColorMapping[type];
-  const statusIcon = addressIcon[type];
-  const statusLabel = t(addressLabel[type]);
+  const { color, icon, label } = ADDRESS_TYPE_CONFIG[type];
 
   return (
     <>
       <View style={styles.header}>
         <StatusPill
-          icon={statusIcon}
-          color={statusColor}
-          label={statusLabel}
+          icon={icon}
+          color={color}
+          label={t(label)}
         />
         <Pressable onPress={deleteHandler}>
           <IconBadge icon="trash" variant="danger" />

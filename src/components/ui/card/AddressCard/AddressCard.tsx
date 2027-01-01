@@ -4,7 +4,7 @@ import { View } from "react-native";
 import { IconBadge } from "../../display";
 import { StatusPill } from "../../feedback";
 import InfoCard from "../InfoCard/InfoCard";
-import { addressColorMapping, addressIcon, addressLabel } from "./AddressCard.constants";
+import { ADDRESS_TYPE_CONFIG } from "./AddressCard.constants";
 import { AddressCardProps } from "./AddressCard.types";
 import useAddressCardStyles from "./useAddressCardStyles";
 
@@ -19,9 +19,7 @@ const AddressCard = ({
 }: AddressCardProps) => {
   const { t } = useTranslation();
   const { styles, colors } = useAddressCardStyles();
-  const colorSchema = addressColorMapping[type];
-
-  const StatusPillLabel = t(addressLabel[type]);
+  const { color, icon, label } = ADDRESS_TYPE_CONFIG[type];
 
   return (
     <InfoCard onPress={onPress} style={style} isSelected={isSelected}>
@@ -38,11 +36,11 @@ const AddressCard = ({
 
       <InfoCard.Leading title={city} description={address} />
       <InfoCard.Trailing>
-        <IconBadge icon="map-pin" variant={colorSchema} />
+        <IconBadge icon="map-pin" variant={color} />
         <StatusPill
-          icon={addressIcon[type]}
-          label={StatusPillLabel}
-          color={colorSchema}
+          icon={icon}
+          label={t(label)}
+          color={color}
         />
       </InfoCard.Trailing>
     </InfoCard>
