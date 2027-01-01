@@ -62,7 +62,7 @@ const icons = {
   close: Close,
   "map-pin": MapPin,
   "map-pin-other": MapPinOther,
-  "brief-case": Briefcase,
+  briefcase: Briefcase,
   home: Home,
   building: Building,
   camera: Camera,

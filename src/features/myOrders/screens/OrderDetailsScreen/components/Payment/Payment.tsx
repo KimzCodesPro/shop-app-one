@@ -1,0 +1,23 @@
+import Icon from "@/components/icons";
+import { CardWrapper } from "@/components/ui/card";
+import { Typography } from "@/components/ui/typography";
+import { View } from "react-native";
+import { PaymentProps } from "./Payment.types";
+import usePaymentStyles from "./usePaymentStyles";
+
+const Payment = ({ type, cardNumber }: PaymentProps) => {
+  const { styles, colors } = usePaymentStyles();
+
+  return (
+    <CardWrapper style={styles.container}>
+      <View style={styles.iconContainer}>
+        <Icon name="credit-card" size="sm" color={colors.primary.pressed} />
+      </View>
+      <Typography color={colors.foreground.primary} variant="smallBold">
+        {type} · •••• {cardNumber}
+      </Typography>
+    </CardWrapper>
+  );
+};
+
+export default Payment;

@@ -38,7 +38,7 @@ const HISTORY_ORDERS_LIST = [
 const HAS_MY_ORDERS: boolean = true;
 const HAS_HISTORY_ORDERS: boolean = true;
 
-const ORDER = {
+const ORDER_INFO = {
   orderNumber: "#KMZ-2024-0142",
   placedAt: "May 15, 2024",
   status: "onProgress",
@@ -94,7 +94,13 @@ const TRACKING_STEPS = [
   { stage: "delivered", date: "Estimated May 20" },
 ] as const;
 
-const ACTIVE_STAGE = "inTransit";
+const ACTIVE_STAGE = "delivered";
+
+const ORDER_TRACKING = {
+  trackingNumber: "DHL-9847-2018",
+  carrier: "DHL Express",
+  estimatedDelivery: "May 20",
+} as const;
 
 export {
   ACTIVE_STAGE,
@@ -102,9 +108,10 @@ export {
   HAS_MY_ORDERS,
   HISTORY_ORDERS_LIST,
   MY_ORDERS_LIST,
-  ORDER,
+  ORDER_INFO,
   ORDER_ITEMS,
   ORDER_SUMMARY,
+  ORDER_TRACKING,
   TRACKING_STEPS
 };
 
