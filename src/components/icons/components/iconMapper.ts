@@ -37,12 +37,14 @@ import Mail from "./Mail";
 import MailOpened from "./MailOpened";
 import MapPin from "./MapPin";
 import MapPinOther from "./MapPinOther";
+import Minus from "./Minus";
 import Palette from "./Palette";
+import Plus from "./Plus";
 import Search from "./Search";
 import Shield from "./Shield";
 import ShieldX from "./ShieldX";
-import ShoppingCart from "./ShoppingCart";
 import ShoppingBag from "./ShoppingBag";
+import ShoppingCart from "./ShoppingCart";
 import Star from "./Star";
 import Trash from "./Trash";
 import Truck from "./Truck";
@@ -102,6 +104,8 @@ const icons = {
   "chevron-left": ChevronLeft,
   trash: Trash,
   history: History,
+  minus: Minus,
+  plus: Plus,
 } as const;
 
 export default icons;

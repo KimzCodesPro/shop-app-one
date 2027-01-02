@@ -21,7 +21,7 @@ const useSwitchStyles = (enabled: boolean, disabled?: boolean) => {
     },
     indicator: {
       width: HS(16),
-      height: VS(16),
+      height: HS(16),
       borderRadius: radius.full,
       backgroundColor: colors.background.card,
     },

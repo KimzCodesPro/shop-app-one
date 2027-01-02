@@ -3,8 +3,8 @@ import { useRef, useState } from "react";
 import { View } from "react-native";
 import { Carousel, CarouselRef } from "react-native-reanimated-carousel";
 
-import PaginationDot from "./PaginationDot/PaginationDot";
 import type { CarouselProps } from "./Carousel.types";
+import PaginationDot from "./PaginationDot/PaginationDot";
 import useCarouselStyles from "./useCarouselStyles";
 
 const { VS } = scalingMethods;
@@ -17,6 +17,7 @@ const RNCarousel = <T,>({
   loop = false,
   autoplay = false,
   autoplayInterval = 3000,
+  indicatorContainerStyle,
   style,
 }: CarouselProps<T>) => {
   const ref = useRef<CarouselRef>(null);
@@ -38,7 +39,7 @@ const RNCarousel = <T,>({
         }}
       />
 
-      <View style={styles.paginationContainer}>
+      <View style={[styles.paginationContainer, indicatorContainerStyle]}>
         {data.map((_, index) => (
           <PaginationDot
             key={index}

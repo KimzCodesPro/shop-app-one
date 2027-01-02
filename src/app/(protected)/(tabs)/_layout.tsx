@@ -21,7 +21,7 @@ export default function TabLayout() {
               iconName="truck"
             />
           </TabTrigger>
-          <TabTrigger name="myCard" href="/myCard" asChild>
+          <TabTrigger name="myCart" href="/myCart" asChild>
             <CustomBottomTabButton
               label={t("common_bottomTabMyCart")}
               iconName="shopping-cart"

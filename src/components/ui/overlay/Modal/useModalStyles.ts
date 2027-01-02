@@ -35,7 +35,7 @@ const useModalStyles = () => {
     },
     contentCloseBTN: {
       position: "absolute",
-      height: VS(32),
+      height: HS(32),
       width: HS(32),
       backgroundColor: colors.background.surface,
       borderRadius: radius.full,

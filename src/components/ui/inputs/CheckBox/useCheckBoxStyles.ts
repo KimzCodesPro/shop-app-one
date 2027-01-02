@@ -2,7 +2,7 @@ import { opacity, radius } from "@/constants";
 import { useTheme } from "@/hooks";
 import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
-const { HS, VS } = scalingMethods;
+const { HS } = scalingMethods;
 
 const useCheckBoxStyles = (isChecked: boolean, disabled?: boolean) => {
   const colors = useTheme();
@@ -10,7 +10,7 @@ const useCheckBoxStyles = (isChecked: boolean, disabled?: boolean) => {
   const styles = StyleSheet.create({
     container: {
       width: HS(20),
-      height: VS(20),
+      height: HS(20),
       backgroundColor: isChecked
         ? colors.primary.base
         : colors.background.base,

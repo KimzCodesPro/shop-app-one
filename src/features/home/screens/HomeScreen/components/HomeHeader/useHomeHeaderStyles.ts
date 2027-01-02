@@ -3,7 +3,7 @@ import spacing from "@/constants/spacing";
 import { useTheme } from "@/hooks";
 import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
-const { HS, VS } = scalingMethods;
+const { HS } = scalingMethods;
 
 const useHomeHeaderStyles = () => {
   const colors = useTheme();
@@ -21,7 +21,7 @@ const useHomeHeaderStyles = () => {
     },
     notificationIndicator: {
       width: HS(6),
-      height: VS(6),
+      height: HS(6),
       borderRadius: radius.full,
       backgroundColor: colors.danger.base,
       position: "absolute",

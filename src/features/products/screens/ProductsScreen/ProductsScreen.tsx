@@ -7,7 +7,7 @@ import styles from "./ProductsScreen.styles";
 import useProductsScreen from "./useProductsScreen";
 
 const ProductsScreen = () => {
-  const { t, colors, products } = useProductsScreen();
+  const { t, colors, products, openProductHandler } = useProductsScreen();
 
   return (
     <ScreenLayout
@@ -34,7 +34,7 @@ const ProductsScreen = () => {
             imgSrc={item.img}
             imageHeight="large"
             isFavorite={false}
-            onPress={() => {}}
+            onPress={() => openProductHandler(item.id)}
             style={index % 2 === 0 ? styles.cardStart : styles.cardEnd}
           />
         )}

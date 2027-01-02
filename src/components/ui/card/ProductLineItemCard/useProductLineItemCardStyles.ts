@@ -3,7 +3,7 @@ import { useTheme } from "@/hooks";
 import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
 
-const { HS, VS } = scalingMethods;
+const { HS } = scalingMethods;
 const useProductLineItemCardStyles = () => {
   const colors = useTheme();
 
@@ -15,7 +15,7 @@ const useProductLineItemCardStyles = () => {
     },
     image: {
       width: HS(60),
-      height: VS(60),
+      height: HS(60),
       borderRadius: radius.md,
     },
     info: {

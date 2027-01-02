@@ -1,11 +1,11 @@
 import { Text, View } from "react-native";
 
-const myCard = () => {
+const myCart = () => {
   return (
     <View>
-      <Text>myCard</Text>
+      <Text>myCart</Text>
     </View>
   );
 };
 
-export default myCard;
+export default myCart;

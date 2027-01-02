@@ -18,7 +18,7 @@ const useStoreScreen = () => {
 
   const openProductHandler = (itemId: number) => {
     router.push({
-      pathname: "/products",
+      pathname: "/productDetails",
       params: {
         id: itemId,
       },

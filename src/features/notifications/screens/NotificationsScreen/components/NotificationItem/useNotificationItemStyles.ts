@@ -3,7 +3,7 @@ import spacing from "@/constants/spacing";
 import { useTheme } from "@/hooks";
 import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
-const { HS, VS } = scalingMethods;
+const { HS } = scalingMethods;
 
 const useNotificationItemStyles = () => {
   const colors = useTheme();
@@ -16,7 +16,7 @@ const useNotificationItemStyles = () => {
     },
     iconWrapper: {
       width: HS(48),
-      height: VS(48),
+      height: HS(48),
       backgroundColor: colors.background.surface,
       alignItems: "center",
       justifyContent: "center",
