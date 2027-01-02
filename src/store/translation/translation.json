@@ -244,7 +244,15 @@
       "orders_detailsPayment": "الدفع",
       "orders_detailsTrackButton": "تتبع الطلب",
       "orders_oneItem": "منتج",
-      "orders_moreItems": "منتجات إضافية"
+      "orders_moreItems": "منتجات إضافية",
+      "itemDetails_title": "تفاصيل المنتج",
+      "itemDetails_inStock": "متوفر",
+      "itemDetails_color": "اللون",
+      "itemDetails_chooseAmount": "اختر الكمية :",
+      "itemDetails_total": "الإجمالي",
+      "itemDetails_addToCartButton": "أضف إلى السلة",
+      "itemDetails_outOfStock": "غير متوفر",
+      "itemDetails_notifyMeButton": "أشعرني عند توفره"
     }
   },
   "en": {
@@ -492,7 +500,15 @@
       "orders_detailsPayment": "Payment",
       "orders_detailsTrackButton": "Track Order",
       "orders_oneItem": "item",
-      "orders_moreItems": "more items"
+      "orders_moreItems": "more items",
+      "itemDetails_title": "Product Detail",
+      "itemDetails_inStock": "In Stock",
+      "itemDetails_color": "Color",
+      "itemDetails_chooseAmount": "Choose amount :",
+      "itemDetails_total": "Total",
+      "itemDetails_addToCartButton": "Add to Cart",
+      "itemDetails_outOfStock": "Out of Stock",
+      "itemDetails_notifyMeButton": "Notify When Available"
     }
   }
 }

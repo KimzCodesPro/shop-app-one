@@ -11,6 +11,7 @@ export type VerticalCenterAlignment = boolean;
 type ScreenLayoutBaseProps = {
   renderTopBar?: () => React.ReactNode;
   hasTabBar?: boolean;
+  hasTopBarGap?: boolean;
   paddingSides?: ScreenPaddingSides;
   horizontalCenterAlignment?: HorizontalCenterAlignment;
   verticalCenterAlignment?: VerticalCenterAlignment;
@@ -33,6 +34,7 @@ export type ScreenLayoutProps = ScreenLayoutBaseProps &
   ScreenLayoutConditionalProps;
 
 export type UseStylesArgs = {
+  hasTopBarGap: boolean;
   hasTopBar: boolean;
   hasTabBar: boolean;
   paddingSides: ScreenPaddingSides;

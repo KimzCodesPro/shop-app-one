@@ -9,11 +9,21 @@ const useNewArrivalsScreen = () => {
 
   const products = PRODUCTS_LIST;
 
+  const openProductHandler = (itemId: number) => {
+    router.push({
+      pathname: "/productDetails",
+      params: {
+        id: itemId,
+      },
+    });
+  };
+
   return {
     t,
     colors,
     router,
     products,
+    openProductHandler,
   };
 };
 

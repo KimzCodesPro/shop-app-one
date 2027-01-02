@@ -7,7 +7,7 @@ import styles from "./NewArrivalsScreen.styles";
 import useNewArrivalsScreen from "./useNewArrivalsScreen";
 
 const NewArrivalsScreen = () => {
-  const { t, colors, products } = useNewArrivalsScreen();
+  const { t, colors, products, openProductHandler } = useNewArrivalsScreen();
 
   return (
     <ScreenLayout
@@ -34,7 +34,7 @@ const NewArrivalsScreen = () => {
             imgSrc={item.img}
             imageHeight="large"
             isFavorite={false}
-            onPress={() => {}}
+            onPress={() => openProductHandler(item.id)}
             style={index % 2 === 0 ? styles.cardStart : styles.cardEnd}
           />
         )}

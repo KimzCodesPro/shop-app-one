@@ -11,6 +11,16 @@ import { HomeTabProps } from "./HomeTab.types";
 const HomeTab = ({ slides, products, brands }: HomeTabProps) => {
   const { t } = useTranslation();
   const router = useRouter();
+
+  const openProductHandler = (itemId: number) => {
+    router.push({
+      pathname: "/productDetails",
+      params: {
+        id: itemId,
+      },
+    });
+  };
+
   return (
     <View>
       <Gutter>
@@ -75,7 +85,7 @@ const HomeTab = ({ slides, products, brands }: HomeTabProps) => {
               price={item.price}
               imgSrc={item.img}
               isFavorite={false}
-              onPress={() => {}}
+              onPress={() => openProductHandler(item.id)}
             />
           )}
         />
@@ -98,7 +108,7 @@ const HomeTab = ({ slides, products, brands }: HomeTabProps) => {
               discountPrice={item.salePrice}
               imgSrc={item.img}
               isFavorite={false}
-              onPress={() => {}}
+              onPress={() => openProductHandler(item.id)}
             />
           )}
         />

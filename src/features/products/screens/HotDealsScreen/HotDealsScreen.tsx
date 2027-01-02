@@ -7,7 +7,7 @@ import styles from "./HotDealsScreen.styles";
 import useHotDealsScreen from "./useHotDealsScreen";
 
 const HotDealsScreen = () => {
-  const { t, colors, products } = useHotDealsScreen();
+  const { t, colors, products, openProductHandler } = useHotDealsScreen();
 
   return (
     <ScreenLayout
@@ -35,7 +35,7 @@ const HotDealsScreen = () => {
             imgSrc={item.img}
             imageHeight="large"
             isFavorite={false}
-            onPress={() => {}}
+            onPress={() => openProductHandler(item.id)}
             style={index % 2 === 0 ? styles.cardStart : styles.cardEnd}
           />
         )}

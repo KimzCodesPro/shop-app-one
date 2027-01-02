@@ -6,6 +6,7 @@ import useScreenLayoutStyles from "./useScreenLayoutStyles";
 
 const ScreenLayout = ({
   hasTabBar = false,
+  hasTopBarGap = true,
   paddingSides = "both",
   children,
   contentContainerStyle,
@@ -19,6 +20,7 @@ const ScreenLayout = ({
   const { styles } = useScreenLayoutStyles({
     hasTopBar: !!renderTopBar,
     hasTabBar,
+    hasTopBarGap,
     paddingSides,
     horizontalCenterAlignment,
     verticalCenterAlignment,

@@ -6,7 +6,7 @@ import styles from "./FavoritesScreen.styles";
 import useFavoritesScreen from "./useFavoritesScreen";
 
 const FavoritesScreen = () => {
-  const { t, products } = useFavoritesScreen();
+  const { t, products, openProductHandler } = useFavoritesScreen();
 
   return (
     <ScreenLayout
@@ -27,7 +27,7 @@ const FavoritesScreen = () => {
             imgSrc={item.img}
             imageHeight="large"
             isFavorite
-            onPress={() => {}}
+            onPress={() => openProductHandler(item.id)}
             style={index % 2 === 0 ? styles.cardStart : styles.cardEnd}
           />
         )}
