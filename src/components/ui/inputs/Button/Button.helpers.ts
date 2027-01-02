@@ -7,6 +7,11 @@ export const buttonVariantColor = (colors: ThemePalette) => {
       typography: colors.foreground.contrast,
       border: colors.primary.base,
     },
+    danger: {
+      background: colors.danger.tint,
+      typography: colors.danger.base,
+      border: colors.danger.base,
+    },
     "primary-outline": {
       background: colors.background.base,
       typography: colors.primary.base,
