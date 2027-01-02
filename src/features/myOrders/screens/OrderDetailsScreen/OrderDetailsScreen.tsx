@@ -1,3 +1,4 @@
+import { Button } from "@/components/ui/inputs";
 import {
   Gutter,
   ScreenLayout,
@@ -5,9 +6,8 @@ import {
   VerticalScrollView,
 } from "@/components/ui/layout";
 import { TopBar } from "@/components/ui/navigations";
-import { useTranslation } from "@/hooks";
+import { Modal } from "@/components/ui/overlay";
 import { ORDER_INFO, ORDER_ITEMS, ORDER_SUMMARY } from "@/mockData/orders";
-import { useRouter } from "expo-router";
 import {
   ItemList,
   OrderDetailsStickyFooter,
@@ -17,10 +17,16 @@ import {
   ShippingAddress,
 } from "./components";
 import styles from "./OrderDetailsScreen.styles";
+import useOrderDetailsScreen from "./useOrderDetailsScreen";
 
 const OrderDetailsScreen = () => {
-  const { t } = useTranslation();
-  const router = useRouter();
+  const {
+    viewCancelOrderModal,
+    setViewCancelOrderModal,
+    cancelOrderHandler,
+    t,
+    openOrderTrackingHandler,
+  } = useOrderDetailsScreen();
 
   return (
     <ScreenLayout
@@ -89,8 +95,28 @@ const OrderDetailsScreen = () => {
       </VerticalScrollView>
 
       <OrderDetailsStickyFooter
-        onPress={() => router.push({ pathname: "/myOrders/orderTracking" })}
+        onTrack={openOrderTrackingHandler}
+        onCancel={cancelOrderHandler}
       />
+
+      {/* Cancel Order Modal */}
+      <Modal
+        title={t("orders_cancelDialogTitle")}
+        description={t("orders_cancelDialogDesc", {
+          number: ORDER_INFO.orderNumber,
+        })}
+        visible={viewCancelOrderModal}
+      >
+        <Button
+          title={t("orders_cancelDialogKeep")}
+          onPress={() => setViewCancelOrderModal(false)}
+        />
+        <Button
+          variant="link-danger"
+          title={t("orders_detailsCancelButton")}
+          onPress={() => setViewCancelOrderModal(false)}
+        />
+      </Modal>
     </ScreenLayout>
   );
 };

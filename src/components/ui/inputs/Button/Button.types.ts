@@ -3,6 +3,7 @@ import { IconName } from "../../../icons";
 
 export type VariantType =
   | "primary"
+  | "danger"
   | "primary-outline"
   | "chip"
   | "link"
