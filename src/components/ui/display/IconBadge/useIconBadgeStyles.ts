@@ -3,7 +3,7 @@ import { useTheme } from "@/hooks";
 import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
 import { iconBadgeColor } from "./IconBadge.helpers";
-const { HS, VS } = scalingMethods;
+const { HS } = scalingMethods;
 
 const useIconBadgeStyles = () => {
   const colors = useTheme();
@@ -14,7 +14,7 @@ const useIconBadgeStyles = () => {
     container: {
       alignItems: "center",
       justifyContent: "center",
-      height: VS(45),
+      height: HS(45),
       width: HS(45),
       borderRadius: radius.full,
       backgroundColor: colors.background.surface,

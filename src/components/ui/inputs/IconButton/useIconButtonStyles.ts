@@ -4,7 +4,7 @@ import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
 import { iconButtonVariantColor } from "./IconButton.helpers";
 import { IconButtonVariant } from "./IconButton.types";
-const { VS, HS } = scalingMethods;
+const { HS } = scalingMethods;
 
 const useIconButtonStyles = (variant: IconButtonVariant, disabled: boolean) => {
   const colors = useTheme();
@@ -13,7 +13,7 @@ const useIconButtonStyles = (variant: IconButtonVariant, disabled: boolean) => {
   const styles = StyleSheet.create({
     button: {
       width: HS(49),
-      height: VS(49),
+      height: HS(49),
       alignItems: "center",
       justifyContent: "center",
       borderRadius: radius.sm,

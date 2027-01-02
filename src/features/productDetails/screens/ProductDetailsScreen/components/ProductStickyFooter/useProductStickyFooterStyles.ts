@@ -13,17 +13,16 @@ const useProductStickyFooterStyles = () => {
       borderTopWidth: 1,
       borderTopColor: colors.border.default,
       backgroundColor: colors.background.base,
-      height: VS(120),
+      height: VS(100),
       position: "absolute",
       bottom: 0,
       left: 0,
       right: 0,
       paddingTop: spacing.space12.height,
       paddingHorizontal: spacing.space24.width,
-    },
-    content: {
       gap: spacing.space12.height,
     },
+
     amountRow: {
       flexDirection: "row",
       alignItems: "center",

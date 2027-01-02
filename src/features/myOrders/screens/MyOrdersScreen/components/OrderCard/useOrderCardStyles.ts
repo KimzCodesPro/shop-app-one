@@ -3,7 +3,7 @@ import spacing from "@/constants/spacing";
 import { useTheme } from "@/hooks";
 import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
-const { HS, VS } = scalingMethods;
+const { HS } = scalingMethods;
 
 const useOrderCardStyles = () => {
   const colors = useTheme();
@@ -28,7 +28,7 @@ const useOrderCardStyles = () => {
     },
     productImage: {
       width: HS(28),
-      height: VS(28),
+      height: HS(28),
       borderRadius: radius.full,
       borderWidth: 2,
       borderColor: colors.background.base,

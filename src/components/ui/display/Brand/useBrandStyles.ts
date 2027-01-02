@@ -3,7 +3,7 @@ import spacing from "@/constants/spacing";
 import { useTheme } from "@/hooks";
 import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
-const { HS, VS } = scalingMethods;
+const { HS } = scalingMethods;
 
 const useBrandStyles = () => {
   const colors = useTheme();
@@ -15,7 +15,7 @@ const useBrandStyles = () => {
     },
     logo: {
       width: HS(64),
-      height: VS(64),
+      height: HS(64),
       borderRadius: radius.full,
     },
   });

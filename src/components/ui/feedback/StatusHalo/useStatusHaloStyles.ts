@@ -4,7 +4,7 @@ import { StatusVariant } from "@/types/theme.types";
 import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
 import { statusHaloColor } from "./StatusHalo.helpers";
-const { HS, VS } = scalingMethods;
+const { HS } = scalingMethods;
 
 const useStatusHaloStyles = (variant: StatusVariant) => {
   const colors = useTheme();
@@ -13,7 +13,7 @@ const useStatusHaloStyles = (variant: StatusVariant) => {
   const styles = StyleSheet.create({
     halo: {
       width: HS(130),
-      height: VS(130),
+      height: HS(130),
       borderRadius: radius.full,
       alignItems: "center",
       justifyContent: "center",
@@ -21,7 +21,7 @@ const useStatusHaloStyles = (variant: StatusVariant) => {
     },
     inner: {
       width: HS(90),
-      height: VS(90),
+      height: HS(90),
       borderRadius: radius.full,
       alignItems: "center",
       justifyContent: "center",

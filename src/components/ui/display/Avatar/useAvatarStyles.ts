@@ -4,7 +4,7 @@ import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
 import { Sizes } from "./Avatar.types";
 
-const { HS, VS } = scalingMethods;
+const { HS } = scalingMethods;
 
 const useAvatarStyles = (size: Sizes) => {
   const colors = useTheme();
@@ -12,15 +12,15 @@ const useAvatarStyles = (size: Sizes) => {
   const sizes = {
     sm: {
       width: HS(44),
-      height: VS(44),
+      height: HS(44),
     },
     md: {
       width: HS(60),
-      height: VS(60),
+      height: HS(60),
     },
     lg: {
       width: HS(120),
-      height: VS(120),
+      height: HS(120),
     },
   };
   const styles = StyleSheet.create({
@@ -40,7 +40,7 @@ const useAvatarStyles = (size: Sizes) => {
       justifyContent: "center",
       alignItems: "center",
       width: HS(42),
-      height: VS(42),
+      height: HS(42),
       borderRadius: radius.full,
       backgroundColor: colors.background.base,
     },
@@ -49,7 +49,7 @@ const useAvatarStyles = (size: Sizes) => {
       alignItems: "center",
       backgroundColor: colors.primary.base,
       width: HS(36),
-      height: VS(36),
+      height: HS(36),
       borderRadius: radius.full,
     },
   });

@@ -2,7 +2,7 @@ import { radius, spacing } from "@/constants";
 import { useTheme } from "@/hooks";
 import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
-const { HS, VS } = scalingMethods;
+const { HS } = scalingMethods;
 
 const useColorSwitcherStyles = () => {
   const colors = useTheme();
@@ -24,7 +24,7 @@ const useColorSwitcherStyles = () => {
     // the item's own color when selected (set in ColorSwitcher)
     colorOuter: {
       width: HS(34),
-      height: VS(34),
+      height: HS(34),
       borderRadius: radius.full,
       borderWidth: 1,
       alignItems: "center",
@@ -34,7 +34,7 @@ const useColorSwitcherStyles = () => {
     // 28 when selected leaves a background.base gap between it and the ring
     colorInner: {
       width: HS(28),
-      height: VS(28),
+      height: HS(28),
       borderRadius: radius.full,
       alignItems: "center",
       justifyContent: "center",

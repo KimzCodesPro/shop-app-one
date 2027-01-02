@@ -1,10 +1,7 @@
-/* eslint-disable @typescript-eslint/no-unused-vars */
 import spacing from "@/constants/spacing";
 import { useTheme } from "@/hooks";
-import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
 
-const { HS, VS } = scalingMethods;
 
 const useShippingAddressStyles = () => {
   const colors = useTheme();

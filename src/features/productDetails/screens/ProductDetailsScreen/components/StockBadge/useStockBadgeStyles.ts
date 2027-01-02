@@ -4,7 +4,7 @@ import { scalingMethods } from "@/utils";
 import { StyleSheet } from "react-native";
 import { getStockBadgeColors } from "./StockBadge.helpers";
 import { StockStatus } from "./StockBadge.types";
-const { HS, VS } = scalingMethods;
+const { HS } = scalingMethods;
 
 const useStockBadgeStyles = (stockStatus: StockStatus) => {
   const colors = useTheme();
@@ -22,7 +22,7 @@ const useStockBadgeStyles = (stockStatus: StockStatus) => {
     },
     dot: {
       width: HS(6),
-      height: VS(6),
+      height: HS(6),
       borderRadius: radius.full,
       backgroundColor: badgeColors.dot,
     },
